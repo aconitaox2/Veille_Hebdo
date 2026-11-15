@@ -388,5 +388,65 @@
     "section": "outils",
     "week": "2026-W45",
     "title": "EntraGoat : infrastructure vulnérable pour la formation et le durcissement Entra ID"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W46",
+    "title": "Microsoft Defender for Office 365 : Disponibilité générale de l'action de remédiation « Déplacer vers la mise en quarantaine »"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W46",
+    "title": "Microsoft Entra ID : Synchronisation inter-locataires des groupes éligibles aux rôles (Preview)"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W46",
+    "title": "Microsoft 365 : Gel des inscriptions Targeted Release et transition vers Standard et Deferred Release"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W46",
+    "title": "Microsoft Intune & Windows Autopatch : Intégration et gouvernance de Quick Machine Recovery (QMR)"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W46",
+    "title": "Zero-day Microsoft Outlook sous exploitation active (CVE-2026-124194) intégré au catalogue CISA KEV"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W46",
+    "title": "Technique « BluePhishing » : abus de consentement OAuth sur les blueprints d'agents d'IA dans Entra ID"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W46",
+    "title": "Phase 1 du durcissement NTLM (CVE-2026-118737) : signature obligatoire pour contrer le relais d'identifiants"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W46",
+    "title": "Entra ID : déploiement d'un défi anti-bot (CAPTCHA) adaptatif sur le MFA téléphonique (SMS et appel)"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W46",
+    "title": "EntraFalcon : cartographie approfondie des Managed Identities et des privilèges Entra ID"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W46",
+    "title": "Prowler v5.49.0 : moteur de menaces émergentes sur les images VM multi-cloud"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W46",
+    "title": "samlgate v0.2.1 : utilitaire d'authentification CLI respectueux de l'accès conditionnel Entra ID"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W46",
+    "title": "Microsoft Entra Private Network Connector v1.5.5130.0 : correctif de sécurité et durcissement"
   }
 ]

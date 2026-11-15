@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Attaques et menaces – 2026-W46 · Veille cyber &amp; Microsoft 365</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Veille cyber &amp; Microsoft 365</a>
+    <nav>
+      <a href="../index.html" >Accueil</a>
+      <a href="../microsoft/index.html" >Nouveautés Microsoft</a><a href="../menaces/index.html" class="on">Attaques et menaces</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumb"><a href="index.html">Attaques et menaces</a> / Semaine 46</p>
+<h1>Attaques et menaces <span class="muted">· semaine 46</span></h1>
+
+<article class="item">
+  <span class="tag">Defender for Endpoint</span>
+  <h3>Zero-day Microsoft Outlook sous exploitation active (CVE-2026-124194) intégré au catalogue CISA KEV</h3>
+  <p>Publiée lors du Patch Tuesday du 10 novembre 2026 et immédiatement inscrite au catalogue Known Exploited Vulnerabilities (KEV) de la CISA, la faille zero-day CVE-2026-124194 affecte Microsoft Outlook au sein de Microsoft 365 Apps et d&#39;Office LTSC. Classée en vulnérabilité d&#39;usurpation (spoofing) avec un score CVSS de 6.5, elle permet à un attaquant distant d&#39;envoyer un fichier de message (.msg) spécialement conçu. À l&#39;ouverture de ce fichier par l&#39;utilisateur, Outlook déclenche une connexion furtive vers un serveur malveillant externe sans présenter l&#39;avertissement habituel de contenu externe, provoquant l&#39;exfiltration du hachage d&#39;authentification NTLMv2.</p>
+  <div class="note"><strong>Se protéger et détecter :</strong> Déployer en urgence les correctifs de build Microsoft 365 Apps, bloquer le trafic SMB sortant (ports TCP 445 et 139) vers Internet au niveau du pare-feu et détecter les activités suspectes via la requête KQL : DeviceNetworkEvents | where InitiatingProcessFileName =~ &#39;outlook.exe&#39; and RemotePort in (445, 139) and RemoteIPType == &#39;Public&#39;.</div>
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124194" target="_blank" rel="noopener noreferrer nofollow">Microsoft Outlook Spoofing Vulnerability (CVE-2026-124194) - MSRC</a><span class="dom">msrc.microsoft.com</span></li><li><span class="stype">officielle</span><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer nofollow">Known Exploited Vulnerabilities Catalog - CISA</a><span class="dom">cisa.gov</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Entra ID</span>
+  <h3>Technique « BluePhishing » : abus de consentement OAuth sur les blueprints d&#39;agents d&#39;IA dans Entra ID</h3>
+  <p>Une nouvelle variante d&#39;attaque par consentement OAuth, dénommée « BluePhishing », a été révélée mi-novembre 2026 ciblant spécifiquement la gestion des agents d&#39;IA dans Microsoft Entra ID. Au lieu d&#39;inciter l&#39;utilisateur à autoriser une application tierce standard, l&#39;attaquant détourne des flux de consentement délégués pour approuver un blueprint d&#39;agent d&#39;IA disposant de privilèges étendus (comme User.Read.All et Group.Read.All). Une fois le consentement validé par la victime, le blueprint permet à l&#39;adversaire d&#39;instancier jusqu&#39;à 250 sous-agents sans aucune sollicitation supplémentaire, échappant ainsi aux vérifications habituelles et offrant une persistance discrète.</p>
+  <div class="note"><strong>Se protéger et détecter :</strong> Verrouiller le consentement utilisateur dans Entra ID (Enterprise apps &gt; Consent and permissions) en exigeant le workflow d&#39;approbation administrateur (Admin Consent Workflow), et auditer les autorisations accordées à des agents ou blueprints via le journal d&#39;audit Entra ID : AuditLogs | where OperationName in (&#39;Consent to application&#39;, &#39;Add delegated permission grant&#39;).</div>
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/manage-consent-requests" target="_blank" rel="noopener noreferrer nofollow">Configure the admin consent workflow - Microsoft Entra ID</a><span class="dom">learn.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Defender for Identity</span>
+  <h3>Phase 1 du durcissement NTLM (CVE-2026-118737) : signature obligatoire pour contrer le relais d&#39;identifiants</h3>
+  <p>Dans le cadre de la mise à jour de sécurité du 10 novembre 2026 (CVE-2026-118737), Microsoft a enclenché la première étape d&#39;un plan de transition visant à neutraliser les attaques par relais NTLM (NTLM Relay). Les clients Windows initient désormais par défaut une véritable signature cryptographique HMAC-MD5 (NTLMSSP_NEGOTIATE_SIGN) au lieu d&#39;utiliser le mode fictif non protégé (ALWAYS_SIGN). Cette phase introduit un mode d&#39;audit approfondi permettant aux administrateurs de repérer les applications et flux hérités qui n&#39;émettent pas de signature, avant l&#39;obligation stricte prévue pour le premier semestre 2027.</p>
+  <div class="note"><strong>Se protéger et détecter :</strong> Surveiller les journaux d&#39;événements Microsoft-Windows-NTLM/Operational (Event ID 4022 côté client et 4023 côté serveur) pour repérer les négociations sans signature, et corréler les tentatives anormales d&#39;authentification NTLM avec les alertes de contournement de protocole dans Defender for Identity.</div>
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://msrc.microsoft.com/update-guide/releaseNote/2026-Nov" target="_blank" rel="noopener noreferrer nofollow">Security Update Guide - November 2026 Release Notes - Microsoft</a><span class="dom">msrc.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Conditional Access</span>
+  <h3>Entra ID : déploiement d&#39;un défi anti-bot (CAPTCHA) adaptatif sur le MFA téléphonique (SMS et appel)</h3>
+  <p>Microsoft a communiqué le 13 novembre 2026 (référence MC1551151) l&#39;activation mondiale d&#39;un mécanisme de vérification anti-bot (CAPTCHA) basé sur le risque pour les flux d&#39;authentification multifacteur reposant sur la téléphonie (SMS et appels vocaux). Cette protection s&#39;enclenche de façon transparente dès lors qu&#39;un modèle d&#39;accès présente un score d&#39;anomalie ou des caractéristiques d&#39;automatisation, neutralisant ainsi les campagnes de fatigue MFA, les scripts d&#39;épuisement de crédits télécoms et le contournement de contrôles d&#39;accès par flooding.</p>
+  <div class="note"><strong>Se protéger et détecter :</strong> Mettre à jour les politiques de Conditional Access en configurant des forces d&#39;authentification (Authentication Strengths) strictes interdisant les méthodes SMS/voix pour les rôles administratifs au profit de passkeys FIDO2 ou de Microsoft Authenticator avec correspondance de numéros.</div>
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://admin.cloud.microsoft/" target="_blank" rel="noopener noreferrer nofollow">MC1551151: Risk-based anti-bot verification (CAPTCHA) for SMS and voice MFA - Microsoft 365 Admin Center</a><span class="dom">admin.cloud.microsoft</span></li><li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strengths" target="_blank" rel="noopener noreferrer nofollow">Conditional Access authentication strength - Microsoft Entra ID</a><span class="dom">learn.microsoft.com</span></li>
+  </ul>
+</article>
+</main>
+<footer class="wrap foot">Récaps générés par IA à partir des sources citées. Mise à jour chaque dimanche.</footer>
+
+</body>
+</html>

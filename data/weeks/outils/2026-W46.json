@@ -1,0 +1,62 @@
+{
+  "week": "2026-W46",
+  "date": "2026-11-15",
+  "items": [
+    {
+      "title": "EntraFalcon : cartographie approfondie des Managed Identities et des privilèges Entra ID",
+      "tag": "Défensif / blue team",
+      "summary": "Développé par le cabinet suisse spécialisé Compass Security sous la conduite du chercheur Christian Feuchter, EntraFalcon est un outil d'évaluation de la posture de sécurité Microsoft Entra ID écrit en PowerShell pur, sans prérequis d'installation de modules lourds ni consentement Graph complexe. Actif depuis début 2025 et cumulant plus de 500 étoiles sur GitHub, le projet a publié une mise à jour notable le 09 novembre 2026. Cette version enrichit l'audit des identités managées (ressources associées, identifiants fédérés et dernière activité) et affine l'évaluation de l'impact des politiques d'accès conditionnel et des attributions de rôles basées sur les groupes.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://github.com/CompassSecurity/EntraFalcon",
+          "title": "Dépôt GitHub - CompassSecurity/EntraFalcon",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "title": "Prowler v5.49.0 : moteur de menaces émergentes sur les images VM multi-cloud",
+      "tag": "Défensif / blue team",
+      "summary": "Prowler est l'un des frameworks open source d'évaluation de la sécurité et de conformité multi-cloud (AWS, Azure, GCP, Kubernetes, M365) les plus réputés du marché, fondé en 2016 par Toni de la Fuente et comptant plus de 15 000 étoiles sur GitHub. Sa version 5.49.0, publiée le 13 novembre 2026, intègre un nouveau mécanisme d'évaluation des menaces émergentes (« Emerging Threats »). Celui-ci permet d'auditer les images de machines virtuelles (notamment dans Azure Compute Gallery et les images personnalisées) par rapport aux vulnérabilités récentes sans attendre le codage d'une vérification logicielle spécifique.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://github.com/prowler-cloud/prowler",
+          "title": "Dépôt GitHub - prowler-cloud/prowler",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "title": "samlgate v0.2.1 : utilitaire d'authentification CLI respectueux de l'accès conditionnel Entra ID",
+      "tag": "Logiciel PC",
+      "summary": "Créé par le développeur Kim Tae-hwan (projet figurecurator), samlgate est un binaire autonome en C# (~13 Mo, sans dépendances Node.js ni Playwright) disponible pour Windows et macOS. Mis à jour en version 0.2.1 avec validation sur Chocolatey début novembre 2026, l'outil modernise les interactions CLI vers des clouds tiers (notamment AWS) fédérés avec un fournisseur d'identité d'entreprise tel que Microsoft Entra ID. Il intercepte directement l'assertion SAML via un profil Edge ou Chrome dédié, permettant de générer les jetons temporaires locaux tout en respectant l'authentification multifacteur et les stratégies d'accès conditionnel du poste client.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://github.com/figurecurator/samlgate",
+          "title": "Dépôt GitHub - figurecurator/samlgate",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Entra Private Network Connector v1.5.5130.0 : correctif de sécurité et durcissement",
+      "tag": "Logiciel PC",
+      "summary": "Microsoft a mis à disposition le 09 novembre 2026 la version 1.5.5130.0 de son connecteur réseau privé pour Windows Server, l'agent indispensable au routage des flux Zero Trust sous Microsoft Entra Private Access et Global Secure Access (ex-Application Proxy). Cet outil d'infrastructure développé par Microsoft corrige une faille de divulgation locale d'informations (CVE-2026-109460) et améliore l'observabilité opérationnelle : intégration d'un historique CPU/RAM sur 24 heures pour les diagnostics de santé, résolution DNS par interface réseau et sécurisation renforcée des fichiers de trace locaux portés à une capacité par défaut de 3 Go.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/reference-version-history",
+          "title": "Microsoft Learn - Entra private network connector version release notes",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        }
+      ]
+    }
+  ]
+}

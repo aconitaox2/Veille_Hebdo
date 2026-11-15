@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Nouveautés Microsoft – 2026-W46 · Veille cyber &amp; Microsoft 365</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Veille cyber &amp; Microsoft 365</a>
+    <nav>
+      <a href="../index.html" >Accueil</a>
+      <a href="../microsoft/index.html" class="on">Nouveautés Microsoft</a><a href="../menaces/index.html" >Attaques et menaces</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumb"><a href="index.html">Nouveautés Microsoft</a> / Semaine 46</p>
+<h1>Nouveautés Microsoft <span class="muted">· semaine 46</span></h1>
+
+<article class="item">
+  <span class="tag">Defender for Office 365</span>
+  <h3>Microsoft Defender for Office 365 : Disponibilité générale de l&#39;action de remédiation « Déplacer vers la mise en quarantaine »</h3>
+  <p>Microsoft déploie à l&#39;échelle mondiale la nouvelle action de remédiation « Move to Quarantine » pour Microsoft Defender for Office 365 Plan 2. Accessible depuis Threat Explorer, la chasse avancée et le centre d&#39;actions unifié, elle permet aux équipes de sécurité d&#39;isoler un e-mail suspect directement depuis la boîte aux lettres d&#39;un utilisateur vers la quarantaine Defender, sans recourir à une suppression définitive ou réversible. Pour les consultants M365 et analystes SOC, cette fonctionnalité offre une alternative idéale pour contenir immédiatement une menace post-livraison tout en conservant la capacité d&#39;investiguer, de restaurer ou de purger le message ultérieurement. Il convient de tester ce flux d&#39;assainissement dans Explorer et de mettre à jour les playbooks d&#39;incident response ainsi que les rôles RBAC associés.</p>
+  
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://techcommunity.microsoft.com/discussions/exchange_general/microsoft-defender-for-office-365-new-%E2%80%9Cmove-to-quarantine%E2%80%9D-feature-coming-soon/4567473" target="_blank" rel="noopener noreferrer nofollow">Microsoft Defender for Office 365: New &#39;Move to Quarantine&#39; Feature Coming Soon - Microsoft Community Hub</a><span class="dom">techcommunity.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Entra ID</span>
+  <h3>Microsoft Entra ID : Synchronisation inter-locataires des groupes éligibles aux rôles (Preview)</h3>
+  <p>Microsoft annonce la prise en charge en préversion publique de la synchronisation des groupes pouvant recevoir des rôles (role-assignable groups) au sein de la synchronisation inter-locataires (Cross-tenant synchronization) pour les environnements de même cloud. Cette évolution permet d&#39;étendre des modèles de gouvernance de groupes sensibles à travers des organisations multilocataires (MTO) sans avoir à recréer manuellement les structures cibles. Note importante : seule la structure du groupe est répliquée (les attributions effectives de rôles restant strictement locales au tenant cible). Les consultants doivent vérifier les règles d&#39;approvisionnement entrant (inbound settings), configurer les attributs de création seule et tester le cloisonnement pour garantir qu&#39;aucun privilège imprévu n&#39;est concédé dans le tenant de destination.</p>
+  
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/whats-new" target="_blank" rel="noopener noreferrer nofollow">What&#39;s new in multitenant organization documentation - Microsoft Entra ID</a><span class="dom">learn.microsoft.com</span></li><li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview" target="_blank" rel="noopener noreferrer nofollow">What is cross-tenant synchronization in Microsoft Entra ID? - Microsoft Learn</a><span class="dom">learn.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Microsoft 365</span>
+  <h3>Microsoft 365 : Gel des inscriptions Targeted Release et transition vers Standard et Deferred Release</h3>
+  <p>Microsoft engage la première étape de retrait de l&#39;historique canal de pré-déploiement « Targeted release » : les administrateurs ne peuvent désormais plus ajouter, retirer ou modifier les utilisateurs inscrits dans ce canal, avant sa fermeture complète prévue pour janvier 2027. La gouvernance du cycle de vie des fonctionnalités M365 bascule sur le nouveau modèle articulé autour des options « Standard release » et « Deferred release ». L&#39;impact pour les administrateurs est immédiat : il faut auditer la configuration des canaux de publication dans le centre d&#39;administration M365, identifier les populations de testeurs (comptes IT, VIP) et réaffecter les utilisateurs aux stratégies adaptées afin d&#39;éviter les surprises de déploiement lors du basculement automatique final.</p>
+  
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/microsoft-365/admin/manage/release-options-in-office-365?view=o365-worldwide" target="_blank" rel="noopener noreferrer nofollow">Configure new Standard and Deferred release options for Microsoft 365 - Microsoft Learn</a><span class="dom">learn.microsoft.com</span></li><li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/partner-center/announcements/2026-november" target="_blank" rel="noopener noreferrer nofollow">November 2026 announcements - Partner Center - Microsoft Learn</a><span class="dom">learn.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Intune</span>
+  <h3>Microsoft Intune &amp; Windows Autopatch : Intégration et gouvernance de Quick Machine Recovery (QMR)</h3>
+  <p>Microsoft finalise l&#39;intégration et la documentation de gouvernance pour Quick Machine Recovery (QMR) au sein des stratégies de mises à jour de qualité dans Intune et Windows Autopatch. Issue de l&#39;initiative de résilience Windows, cette fonctionnalité permet aux terminaux Windows 11 bloqués en échec de démarrage répété de contacter Windows Update via un environnement WinRE sécurisé pour télécharger et appliquer automatiquement un correctif de déblocage cloud. Pour le gestionnaire de flotte, un point de vigilance majeur apparaît : le mode d&#39;approbation (automatique ou manuel) sélectionné lors de la création de la stratégie ne peut plus être modifié par la suite (imposant une recréation). Les administrateurs doivent tester le comportement des terminaux témoins, paramétrer les délais de différé et auditer le nouveau rapport d&#39;état QMR.</p>
+  
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://techcommunity.microsoft.com/blog/windows-itpro-blog/get-started-with-quick-machine-recovery-in-windows/4398487" target="_blank" rel="noopener noreferrer nofollow">Get started with quick machine recovery in Windows - Windows IT Pro Blog</a><span class="dom">techcommunity.microsoft.com</span></li>
+  </ul>
+</article>
+</main>
+<footer class="wrap foot">Récaps générés par IA à partir des sources citées. Mise à jour chaque dimanche.</footer>
+
+</body>
+</html>

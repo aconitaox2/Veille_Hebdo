@@ -1,0 +1,74 @@
+{
+  "week": "2026-W46",
+  "date": "2026-11-15",
+  "items": [
+    {
+      "title": "Zero-day Microsoft Outlook sous exploitation active (CVE-2026-124194) intégré au catalogue CISA KEV",
+      "tag": "Defender for Endpoint",
+      "summary": "Publiée lors du Patch Tuesday du 10 novembre 2026 et immédiatement inscrite au catalogue Known Exploited Vulnerabilities (KEV) de la CISA, la faille zero-day CVE-2026-124194 affecte Microsoft Outlook au sein de Microsoft 365 Apps et d'Office LTSC. Classée en vulnérabilité d'usurpation (spoofing) avec un score CVSS de 6.5, elle permet à un attaquant distant d'envoyer un fichier de message (.msg) spécialement conçu. À l'ouverture de ce fichier par l'utilisateur, Outlook déclenche une connexion furtive vers un serveur malveillant externe sans présenter l'avertissement habituel de contenu externe, provoquant l'exfiltration du hachage d'authentification NTLMv2.",
+      "note": "Déployer en urgence les correctifs de build Microsoft 365 Apps, bloquer le trafic SMB sortant (ports TCP 445 et 139) vers Internet au niveau du pare-feu et détecter les activités suspectes via la requête KQL : DeviceNetworkEvents | where InitiatingProcessFileName =~ 'outlook.exe' and RemotePort in (445, 139) and RemoteIPType == 'Public'.",
+      "sources": [
+        {
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124194",
+          "title": "Microsoft Outlook Spoofing Vulnerability (CVE-2026-124194) - MSRC",
+          "type": "officielle",
+          "domain": "msrc.microsoft.com"
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "title": "Known Exploited Vulnerabilities Catalog - CISA",
+          "type": "officielle",
+          "domain": "cisa.gov"
+        }
+      ]
+    },
+    {
+      "title": "Technique « BluePhishing » : abus de consentement OAuth sur les blueprints d'agents d'IA dans Entra ID",
+      "tag": "Entra ID",
+      "summary": "Une nouvelle variante d'attaque par consentement OAuth, dénommée « BluePhishing », a été révélée mi-novembre 2026 ciblant spécifiquement la gestion des agents d'IA dans Microsoft Entra ID. Au lieu d'inciter l'utilisateur à autoriser une application tierce standard, l'attaquant détourne des flux de consentement délégués pour approuver un blueprint d'agent d'IA disposant de privilèges étendus (comme User.Read.All et Group.Read.All). Une fois le consentement validé par la victime, le blueprint permet à l'adversaire d'instancier jusqu'à 250 sous-agents sans aucune sollicitation supplémentaire, échappant ainsi aux vérifications habituelles et offrant une persistance discrète.",
+      "note": "Verrouiller le consentement utilisateur dans Entra ID (Enterprise apps > Consent and permissions) en exigeant le workflow d'approbation administrateur (Admin Consent Workflow), et auditer les autorisations accordées à des agents ou blueprints via le journal d'audit Entra ID : AuditLogs | where OperationName in ('Consent to application', 'Add delegated permission grant').",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/manage-consent-requests",
+          "title": "Configure the admin consent workflow - Microsoft Entra ID",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Phase 1 du durcissement NTLM (CVE-2026-118737) : signature obligatoire pour contrer le relais d'identifiants",
+      "tag": "Defender for Identity",
+      "summary": "Dans le cadre de la mise à jour de sécurité du 10 novembre 2026 (CVE-2026-118737), Microsoft a enclenché la première étape d'un plan de transition visant à neutraliser les attaques par relais NTLM (NTLM Relay). Les clients Windows initient désormais par défaut une véritable signature cryptographique HMAC-MD5 (NTLMSSP_NEGOTIATE_SIGN) au lieu d'utiliser le mode fictif non protégé (ALWAYS_SIGN). Cette phase introduit un mode d'audit approfondi permettant aux administrateurs de repérer les applications et flux hérités qui n'émettent pas de signature, avant l'obligation stricte prévue pour le premier semestre 2027.",
+      "note": "Surveiller les journaux d'événements Microsoft-Windows-NTLM/Operational (Event ID 4022 côté client et 4023 côté serveur) pour repérer les négociations sans signature, et corréler les tentatives anormales d'authentification NTLM avec les alertes de contournement de protocole dans Defender for Identity.",
+      "sources": [
+        {
+          "url": "https://msrc.microsoft.com/update-guide/releaseNote/2026-Nov",
+          "title": "Security Update Guide - November 2026 Release Notes - Microsoft",
+          "type": "officielle",
+          "domain": "msrc.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Entra ID : déploiement d'un défi anti-bot (CAPTCHA) adaptatif sur le MFA téléphonique (SMS et appel)",
+      "tag": "Conditional Access",
+      "summary": "Microsoft a communiqué le 13 novembre 2026 (référence MC1551151) l'activation mondiale d'un mécanisme de vérification anti-bot (CAPTCHA) basé sur le risque pour les flux d'authentification multifacteur reposant sur la téléphonie (SMS et appels vocaux). Cette protection s'enclenche de façon transparente dès lors qu'un modèle d'accès présente un score d'anomalie ou des caractéristiques d'automatisation, neutralisant ainsi les campagnes de fatigue MFA, les scripts d'épuisement de crédits télécoms et le contournement de contrôles d'accès par flooding.",
+      "note": "Mettre à jour les politiques de Conditional Access en configurant des forces d'authentification (Authentication Strengths) strictes interdisant les méthodes SMS/voix pour les rôles administratifs au profit de passkeys FIDO2 ou de Microsoft Authenticator avec correspondance de numéros.",
+      "sources": [
+        {
+          "url": "https://admin.cloud.microsoft/",
+          "title": "MC1551151: Risk-based anti-bot verification (CAPTCHA) for SMS and voice MFA - Microsoft 365 Admin Center",
+          "type": "officielle",
+          "domain": "admin.cloud.microsoft"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strengths",
+          "title": "Conditional Access authentication strength - Microsoft Entra ID",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        }
+      ]
+    }
+  ]
+}

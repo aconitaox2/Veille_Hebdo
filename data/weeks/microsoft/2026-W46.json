@@ -1,0 +1,74 @@
+{
+  "week": "2026-W46",
+  "date": "2026-11-15",
+  "items": [
+    {
+      "title": "Microsoft Defender for Office 365 : Disponibilité générale de l'action de remédiation « Déplacer vers la mise en quarantaine »",
+      "tag": "Defender for Office 365",
+      "summary": "Microsoft déploie à l'échelle mondiale la nouvelle action de remédiation « Move to Quarantine » pour Microsoft Defender for Office 365 Plan 2. Accessible depuis Threat Explorer, la chasse avancée et le centre d'actions unifié, elle permet aux équipes de sécurité d'isoler un e-mail suspect directement depuis la boîte aux lettres d'un utilisateur vers la quarantaine Defender, sans recourir à une suppression définitive ou réversible. Pour les consultants M365 et analystes SOC, cette fonctionnalité offre une alternative idéale pour contenir immédiatement une menace post-livraison tout en conservant la capacité d'investiguer, de restaurer ou de purger le message ultérieurement. Il convient de tester ce flux d'assainissement dans Explorer et de mettre à jour les playbooks d'incident response ainsi que les rôles RBAC associés.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://techcommunity.microsoft.com/discussions/exchange_general/microsoft-defender-for-office-365-new-%E2%80%9Cmove-to-quarantine%E2%80%9D-feature-coming-soon/4567473",
+          "title": "Microsoft Defender for Office 365: New 'Move to Quarantine' Feature Coming Soon - Microsoft Community Hub",
+          "type": "officielle",
+          "domain": "techcommunity.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Entra ID : Synchronisation inter-locataires des groupes éligibles aux rôles (Preview)",
+      "tag": "Entra ID",
+      "summary": "Microsoft annonce la prise en charge en préversion publique de la synchronisation des groupes pouvant recevoir des rôles (role-assignable groups) au sein de la synchronisation inter-locataires (Cross-tenant synchronization) pour les environnements de même cloud. Cette évolution permet d'étendre des modèles de gouvernance de groupes sensibles à travers des organisations multilocataires (MTO) sans avoir à recréer manuellement les structures cibles. Note importante : seule la structure du groupe est répliquée (les attributions effectives de rôles restant strictement locales au tenant cible). Les consultants doivent vérifier les règles d'approvisionnement entrant (inbound settings), configurer les attributs de création seule et tester le cloisonnement pour garantir qu'aucun privilège imprévu n'est concédé dans le tenant de destination.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/whats-new",
+          "title": "What's new in multitenant organization documentation - Microsoft Entra ID",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview",
+          "title": "What is cross-tenant synchronization in Microsoft Entra ID? - Microsoft Learn",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft 365 : Gel des inscriptions Targeted Release et transition vers Standard et Deferred Release",
+      "tag": "Microsoft 365",
+      "summary": "Microsoft engage la première étape de retrait de l'historique canal de pré-déploiement « Targeted release » : les administrateurs ne peuvent désormais plus ajouter, retirer ou modifier les utilisateurs inscrits dans ce canal, avant sa fermeture complète prévue pour janvier 2027. La gouvernance du cycle de vie des fonctionnalités M365 bascule sur le nouveau modèle articulé autour des options « Standard release » et « Deferred release ». L'impact pour les administrateurs est immédiat : il faut auditer la configuration des canaux de publication dans le centre d'administration M365, identifier les populations de testeurs (comptes IT, VIP) et réaffecter les utilisateurs aux stratégies adaptées afin d'éviter les surprises de déploiement lors du basculement automatique final.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/release-options-in-office-365?view=o365-worldwide",
+          "title": "Configure new Standard and Deferred release options for Microsoft 365 - Microsoft Learn",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november",
+          "title": "November 2026 announcements - Partner Center - Microsoft Learn",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Intune & Windows Autopatch : Intégration et gouvernance de Quick Machine Recovery (QMR)",
+      "tag": "Intune",
+      "summary": "Microsoft finalise l'intégration et la documentation de gouvernance pour Quick Machine Recovery (QMR) au sein des stratégies de mises à jour de qualité dans Intune et Windows Autopatch. Issue de l'initiative de résilience Windows, cette fonctionnalité permet aux terminaux Windows 11 bloqués en échec de démarrage répété de contacter Windows Update via un environnement WinRE sécurisé pour télécharger et appliquer automatiquement un correctif de déblocage cloud. Pour le gestionnaire de flotte, un point de vigilance majeur apparaît : le mode d'approbation (automatique ou manuel) sélectionné lors de la création de la stratégie ne peut plus être modifié par la suite (imposant une recréation). Les administrateurs doivent tester le comportement des terminaux témoins, paramétrer les délais de différé et auditer le nouveau rapport d'état QMR.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://techcommunity.microsoft.com/blog/windows-itpro-blog/get-started-with-quick-machine-recovery-in-windows/4398487",
+          "title": "Get started with quick machine recovery in Windows - Windows IT Pro Blog",
+          "type": "officielle",
+          "domain": "techcommunity.microsoft.com"
+        }
+      ]
+    }
+  ]
+}

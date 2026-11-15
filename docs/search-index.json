@@ -1,5 +1,37 @@
 [
   {
+    "t": "Microsoft Defender for Office 365 : Disponibilité générale de l'action de remédiation « Déplacer vers la mise en quarantaine »",
+    "s": "Microsoft déploie à l'échelle mondiale la nouvelle action de remédiation « Move to Quarantine » pour Microsoft Defender for Office 365 Plan 2. Accessible depuis Threat Explorer, la chasse avancée et le centre d'actions unifié, elle permet aux équipes de sécurité d'isoler un e-mail suspect directemen",
+    "g": "Defender for Office 365",
+    "w": "2026-W46",
+    "u": "microsoft/2026-W46.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft Entra ID : Synchronisation inter-locataires des groupes éligibles aux rôles (Preview)",
+    "s": "Microsoft annonce la prise en charge en préversion publique de la synchronisation des groupes pouvant recevoir des rôles (role-assignable groups) au sein de la synchronisation inter-locataires (Cross-tenant synchronization) pour les environnements de même cloud. Cette évolution permet d'étendre des ",
+    "g": "Entra ID",
+    "w": "2026-W46",
+    "u": "microsoft/2026-W46.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft 365 : Gel des inscriptions Targeted Release et transition vers Standard et Deferred Release",
+    "s": "Microsoft engage la première étape de retrait de l'historique canal de pré-déploiement « Targeted release » : les administrateurs ne peuvent désormais plus ajouter, retirer ou modifier les utilisateurs inscrits dans ce canal, avant sa fermeture complète prévue pour janvier 2027. La gouvernance du cy",
+    "g": "Microsoft 365",
+    "w": "2026-W46",
+    "u": "microsoft/2026-W46.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft Intune & Windows Autopatch : Intégration et gouvernance de Quick Machine Recovery (QMR)",
+    "s": "Microsoft finalise l'intégration et la documentation de gouvernance pour Quick Machine Recovery (QMR) au sein des stratégies de mises à jour de qualité dans Intune et Windows Autopatch. Issue de l'initiative de résilience Windows, cette fonctionnalité permet aux terminaux Windows 11 bloqués en échec",
+    "g": "Intune",
+    "w": "2026-W46",
+    "u": "microsoft/2026-W46.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
     "t": "Microsoft Entra : Préversion publique des plans de stratégie d'accès conditionnel (Policy Plans)",
     "s": "Microsoft lance la préversion publique des plans de stratégie d'accès conditionnel (« policy plans »), un nouveau modèle destiné à maîtriser la prolifération des règles (« policy sprawl ») à l'échelle de l'entreprise. Ce cadre permet de définir l'intention d'accès à un niveau global et de mutualiser",
     "g": "Conditional Access",
@@ -206,6 +238,38 @@
     "w": "2026-W40",
     "u": "microsoft/2026-W40.html",
     "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Zero-day Microsoft Outlook sous exploitation active (CVE-2026-124194) intégré au catalogue CISA KEV",
+    "s": "Publiée lors du Patch Tuesday du 10 novembre 2026 et immédiatement inscrite au catalogue Known Exploited Vulnerabilities (KEV) de la CISA, la faille zero-day CVE-2026-124194 affecte Microsoft Outlook au sein de Microsoft 365 Apps et d'Office LTSC. Classée en vulnérabilité d'usurpation (spoofing) ave",
+    "g": "Defender for Endpoint",
+    "w": "2026-W46",
+    "u": "menaces/2026-W46.html",
+    "sec": "Attaques et menaces"
+  },
+  {
+    "t": "Technique « BluePhishing » : abus de consentement OAuth sur les blueprints d'agents d'IA dans Entra ID",
+    "s": "Une nouvelle variante d'attaque par consentement OAuth, dénommée « BluePhishing », a été révélée mi-novembre 2026 ciblant spécifiquement la gestion des agents d'IA dans Microsoft Entra ID. Au lieu d'inciter l'utilisateur à autoriser une application tierce standard, l'attaquant détourne des flux de c",
+    "g": "Entra ID",
+    "w": "2026-W46",
+    "u": "menaces/2026-W46.html",
+    "sec": "Attaques et menaces"
+  },
+  {
+    "t": "Phase 1 du durcissement NTLM (CVE-2026-118737) : signature obligatoire pour contrer le relais d'identifiants",
+    "s": "Dans le cadre de la mise à jour de sécurité du 10 novembre 2026 (CVE-2026-118737), Microsoft a enclenché la première étape d'un plan de transition visant à neutraliser les attaques par relais NTLM (NTLM Relay). Les clients Windows initient désormais par défaut une véritable signature cryptographique",
+    "g": "Defender for Identity",
+    "w": "2026-W46",
+    "u": "menaces/2026-W46.html",
+    "sec": "Attaques et menaces"
+  },
+  {
+    "t": "Entra ID : déploiement d'un défi anti-bot (CAPTCHA) adaptatif sur le MFA téléphonique (SMS et appel)",
+    "s": "Microsoft a communiqué le 13 novembre 2026 (référence MC1551151) l'activation mondiale d'un mécanisme de vérification anti-bot (CAPTCHA) basé sur le risque pour les flux d'authentification multifacteur reposant sur la téléphonie (SMS et appels vocaux). Cette protection s'enclenche de façon transpare",
+    "g": "Conditional Access",
+    "w": "2026-W46",
+    "u": "menaces/2026-W46.html",
+    "sec": "Attaques et menaces"
   },
   {
     "t": "Campagne « Key Eater » : abus massif de secrets d'applications Entra ID ciblant des MSP et leurs clients",

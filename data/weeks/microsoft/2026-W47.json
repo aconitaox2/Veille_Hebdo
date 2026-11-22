@@ -1,0 +1,124 @@
+{
+  "week": "2026-W47",
+  "date": "2026-11-22",
+  "items": [
+    {
+      "title": "Microsoft Security Exposure Management : Disponibilité générale (GA) au sein de Defender XDR",
+      "tag": "Microsoft 365",
+      "summary": "Microsoft annonce la disponibilité générale de Microsoft Security Exposure Management au sein du portail de sécurité unifié Defender XDR. La solution fournit une visibilité globale sur la surface d'attaque interne et externe grâce à la cartographie continue des chemins d'attaque (Attack Path Analysis) et à l'identification contextuelle des actifs stratégiques (« Crown Jewels »). Pour le consultant en cybersécurité, cela transforme l'évaluation de la posture en remplaçant la priorisation brute par score CVSS par une priorisation basée sur le risque d'exploitation effectif. Il convient d'activer l'outil dans Defender XDR, de classifier les ressources critiques du tenant et d'aligner les plans de remédiation sur les chemins d'attaque prioritaires.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://news.microsoft.com/ignite-2024-book-of-news/",
+          "title": "Microsoft Ignite 2024 Book of News",
+          "type": "officielle",
+          "domain": "news.microsoft.com"
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-news-whats-new-in-microsoft-defender-xdr/4303104",
+          "title": "Ignite news: What's new in Microsoft Defender XDR?",
+          "type": "officielle",
+          "domain": "techcommunity.microsoft.com"
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/security/blog/2024/11/19/ai-innovations-for-a-more-secure-future-unveiled-at-microsoft-ignite/",
+          "title": "AI innovations for a more secure future unveiled at Microsoft Ignite",
+          "type": "officielle",
+          "domain": "microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Defender for Office 365 : Détection et classification du phishing BEC assistées par LLM",
+      "tag": "Defender for Office 365",
+      "summary": "Microsoft intègre des modèles de langage (LLM) dans les algorithmes de filtrage de Defender for Office 365 pour contrer les attaques de type Business Email Compromise (BEC) et l'ingénierie sociale complexe. Cette technologie analyse la sémantique et l'intention réelle de l'expéditeur, permettant d'intercepter les attaques purement textuelles (demandes de virement frauduleuses, usurpation d'identité) sans lien URL ni pièce jointe suspecte. Pour le consultant, cette avancée comble un angle mort historique du filtrage de messagerie. Il est recommandé de surveiller les nouvelles classifications d'incidents BEC dans Threat Explorer et d'analyser les faux positifs éventuels sur les échanges exécutifs.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new",
+          "title": "What's new in Microsoft Defender for Office 365",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-news-whats-new-in-microsoft-defender-xdr/4303104",
+          "title": "Ignite news: What's new in Microsoft Defender XDR?",
+          "type": "officielle",
+          "domain": "techcommunity.microsoft.com"
+        },
+        {
+          "url": "https://news.microsoft.com/ignite-2024-book-of-news/",
+          "title": "Microsoft Ignite 2024 Book of News",
+          "type": "officielle",
+          "domain": "news.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Purview : Extension du DLP à Microsoft 365 Copilot et surveillance des risques GenAI",
+      "tag": "Purview",
+      "summary": "Microsoft Purview introduit en préversion publique l'application des stratégies de protection contre la perte de données (DLP) directement au périmètre de Microsoft 365 Copilot, complétée par de nouveaux indicateurs Insider Risk Management dédiés à l'IA générative. Ces contrôles empêchent les fuites de données sensibles dans les requêtes et réponses de Copilot tout en détectant les prompt injections et les partages abusifs. Pour un consultant administrant M365, cela lève un verrou sécuritaire crucial avant le déploiement massif de Copilot. Il faut intégrer l'emplacement Copilot dans les stratégies DLP existantes, calibrer les seuils de sensibilité (SIT) et auditer les alertes de conformité associées.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://news.microsoft.com/ignite-2024-book-of-news/",
+          "title": "Microsoft Ignite 2024 Book of News",
+          "type": "officielle",
+          "domain": "news.microsoft.com"
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/security/blog/2024/11/19/ai-innovations-for-a-more-secure-future-unveiled-at-microsoft-ignite/",
+          "title": "AI innovations for a more secure future unveiled at Microsoft Ignite",
+          "type": "officielle",
+          "domain": "microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Intune & Windows 11 : Intégration d'Administrator Protection contre l'élévation de privilèges",
+      "tag": "Intune",
+      "summary": "Microsoft intègre les paramètres de configuration d'Administrator Protection dans le catalogue de paramètres (Settings Catalog) d'Intune pour Windows 11. Cette fonctionnalité remplace le modèle UAC standard en cloisonnant les sessions d'administration : les élévations ponctuelles génèrent un compte virtuel temporaire validé par Windows Hello, détruit dès la complétion de la commande. Pour le consultant Modern Workplace, ce mécanisme neutralise les attaques d'invalidation de token et de bypass UAC sur les postes à profil administrateur local. Il est recommandé de tester la compatibilité applicative et le comportement des prompts d'élévation sur un anneau pilote avant tout déploiement par profil Intune.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/windows/security/application-security/application-control/administrator-protection/",
+          "title": "Administrator protection | Microsoft Learn",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/windows-itpro-blog/administrator-protection-on-windows-11/4303482",
+          "title": "Administrator protection on Windows 11",
+          "type": "officielle",
+          "domain": "techcommunity.microsoft.com"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/intune/whats-new/",
+          "title": "What's new in Microsoft Intune",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Entra ID : Activation des rôles PIM et gouvernance des privilèges depuis MyAccess",
+      "tag": "Entra ID",
+      "summary": "Microsoft fait évoluer le portail MyAccess (myaccess.microsoft.com) pour permettre l'activation directe des rôles éligibles Privileged Identity Management (PIM) sans obligation d'accéder au portail d'administration Microsoft Entra. Cette dissociation étanche entre l'activation Just-in-Time des privilèges et la console d'administration globale réduit l'exposition des environnements et simplifie l'adoption pour les utilisateurs opérationnels. Pour le consultant en gestion des identités, cette nouveauté s'inscrit dans le renforcement du moindre privilège : il convient de mettre à jour les guides utilisateurs, de valider l'expérience d'élévation sous MFA et d'envisager la restriction stricte d'accès au portail Entra admin.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://techcommunity.microsoft.com/blog/microsoftintuneblog/enhanced-hardware-inventory-in-intune-coming-in-december/4303744",
+          "title": "AI is changing access. See how Microsoft Entra helps you stay ahead.",
+          "type": "officielle",
+          "domain": "techcommunity.microsoft.com"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview",
+          "title": "What is entitlement management? - Microsoft Entra ID Governance",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        }
+      ]
+    }
+  ]
+}

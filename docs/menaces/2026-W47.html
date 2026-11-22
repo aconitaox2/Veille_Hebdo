@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Attaques et menaces – 2026-W47 · Veille cyber &amp; Microsoft 365</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Veille cyber &amp; Microsoft 365</a>
+    <nav>
+      <a href="../index.html" >Accueil</a>
+      <a href="../microsoft/index.html" >Nouveautés Microsoft</a><a href="../menaces/index.html" class="on">Attaques et menaces</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumb"><a href="index.html">Attaques et menaces</a> / Semaine 47</p>
+<h1>Attaques et menaces <span class="muted">· semaine 47</span></h1>
+
+<article class="item">
+  <span class="tag">Defender for Cloud Apps</span>
+  <h3>Détournement du flux Device Code OAuth ciblant les assistants et agents de développement IA</h3>
+  <p>Microsoft Threat Intelligence alerte sur une adaptation du Device Code Phishing ciblant désormais les interfaces en ligne de commande des agents d&#39;intelligence artificielle (notamment GitHub Copilot CLI). En incitant un collaborateur à saisir un code d&#39;authentification sur le portail légitime de validation de périphérique, l&#39;attaquant s&#39;approprie les droits applicatifs de l&#39;agent IA, lui permettant d&#39;exécuter des instructions non contrôlées, d&#39;extraire des bases de code et d&#39;accéder aux ressources cloud de l&#39;organisation avec les privilèges de la victime.</p>
+  <div class="note"><strong>Se protéger et détecter :</strong> Bloquer l&#39;utilisation du flux de code de périphérique pour les identités standard et les comptes à privilèges à l&#39;aide d&#39;une politique d&#39;Accès conditionnel ciblant les flux d&#39;authentification (Authentication flows). Détecter les requêtes de jeton par Device Code dans Entra ID via la requête KQL : SigninLogs | where AuthenticationProtocol == &#39;deviceCode&#39; and ResultType == 0 | project TimeGenerated, UserPrincipalName, AppDisplayName, IPAddress, DeviceDetail.</div>
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/" target="_blank" rel="noopener noreferrer nofollow">The risks of device code authentication for AI coding agents - Microsoft Security Blog</a><span class="dom">microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">SharePoint</span>
+  <h3>Avis CERT-FR : Vulnérabilités critiques d&#39;exécution de code à distance (RCE) dans Microsoft SharePoint</h3>
+  <p>Le CERT-FR a publié le 17 novembre 2026 l&#39;avis de sécurité CERTFR-2026-AVI-1555 relatif à de multiples vulnérabilités critiques affectant Microsoft SharePoint (notamment CVE-2026-124223 et CVE-2026-124222). Liées à une désérialisation de données non approuvées, ces failles permettent à un assaillant authentifié sur le réseau de provoquer une exécution de code arbitraire à distance (RCE) et d&#39;élever ses privilèges, menaçant l&#39;intégrité des fermes documentaires SharePoint Server et les accès hybrides Microsoft 365 Apps.</p>
+  <div class="note"><strong>Se protéger et détecter :</strong> Déployer sans délai les correctifs Microsoft indiqués dans l&#39;avis (notamment pour SharePoint Server Subscription Edition build 16.0.20326.20278) et isoler les interfaces d&#39;administration. Dans Microsoft Defender for Endpoint, chasser l&#39;exécution de processus anormaux issus du serveur web applicatif avec la requête : DeviceProcessEvents | where InitiatingProcessFileName =~ &#39;w3wp.exe&#39; and FileName in~ (&#39;cmd.exe&#39;, &#39;powershell.exe&#39;, &#39;pwsh.exe&#39;) | project TimeGenerated, DeviceName, InitiatingProcessCommandLine, FileName, ProcessCommandLine.</div>
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1555/" target="_blank" rel="noopener noreferrer nofollow">CERTFR-2026-AVI-1555 : Multiples vulnérabilités dans Microsoft SharePoint - CERT-FR</a><span class="dom">cert.cyber.gouv.fr</span></li>
+  </ul>
+</article>
+</main>
+<footer class="wrap foot">Récaps générés par IA à partir des sources citées. Mise à jour chaque dimanche.</footer>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+{
+  "week": "2026-W47",
+  "date": "2026-11-22",
+  "items": [
+    {
+      "title": "Détournement du flux Device Code OAuth ciblant les assistants et agents de développement IA",
+      "tag": "Defender for Cloud Apps",
+      "summary": "Microsoft Threat Intelligence alerte sur une adaptation du Device Code Phishing ciblant désormais les interfaces en ligne de commande des agents d'intelligence artificielle (notamment GitHub Copilot CLI). En incitant un collaborateur à saisir un code d'authentification sur le portail légitime de validation de périphérique, l'attaquant s'approprie les droits applicatifs de l'agent IA, lui permettant d'exécuter des instructions non contrôlées, d'extraire des bases de code et d'accéder aux ressources cloud de l'organisation avec les privilèges de la victime.",
+      "note": "Bloquer l'utilisation du flux de code de périphérique pour les identités standard et les comptes à privilèges à l'aide d'une politique d'Accès conditionnel ciblant les flux d'authentification (Authentication flows). Détecter les requêtes de jeton par Device Code dans Entra ID via la requête KQL : SigninLogs | where AuthenticationProtocol == 'deviceCode' and ResultType == 0 | project TimeGenerated, UserPrincipalName, AppDisplayName, IPAddress, DeviceDetail.",
+      "sources": [
+        {
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/",
+          "title": "The risks of device code authentication for AI coding agents - Microsoft Security Blog",
+          "type": "officielle",
+          "domain": "microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Avis CERT-FR : Vulnérabilités critiques d'exécution de code à distance (RCE) dans Microsoft SharePoint",
+      "tag": "SharePoint",
+      "summary": "Le CERT-FR a publié le 17 novembre 2026 l'avis de sécurité CERTFR-2026-AVI-1555 relatif à de multiples vulnérabilités critiques affectant Microsoft SharePoint (notamment CVE-2026-124223 et CVE-2026-124222). Liées à une désérialisation de données non approuvées, ces failles permettent à un assaillant authentifié sur le réseau de provoquer une exécution de code arbitraire à distance (RCE) et d'élever ses privilèges, menaçant l'intégrité des fermes documentaires SharePoint Server et les accès hybrides Microsoft 365 Apps.",
+      "note": "Déployer sans délai les correctifs Microsoft indiqués dans l'avis (notamment pour SharePoint Server Subscription Edition build 16.0.20326.20278) et isoler les interfaces d'administration. Dans Microsoft Defender for Endpoint, chasser l'exécution de processus anormaux issus du serveur web applicatif avec la requête : DeviceProcessEvents | where InitiatingProcessFileName =~ 'w3wp.exe' and FileName in~ ('cmd.exe', 'powershell.exe', 'pwsh.exe') | project TimeGenerated, DeviceName, InitiatingProcessCommandLine, FileName, ProcessCommandLine.",
+      "sources": [
+        {
+          "url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1555/",
+          "title": "CERTFR-2026-AVI-1555 : Multiples vulnérabilités dans Microsoft SharePoint - CERT-FR",
+          "type": "officielle",
+          "domain": "cert.cyber.gouv.fr"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,45 @@
 [
   {
+    "t": "Microsoft Security Exposure Management : Disponibilité générale (GA) au sein de Defender XDR",
+    "s": "Microsoft annonce la disponibilité générale de Microsoft Security Exposure Management au sein du portail de sécurité unifié Defender XDR. La solution fournit une visibilité globale sur la surface d'attaque interne et externe grâce à la cartographie continue des chemins d'attaque (Attack Path Analysi",
+    "g": "Microsoft 365",
+    "w": "2026-W47",
+    "u": "microsoft/2026-W47.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft Defender for Office 365 : Détection et classification du phishing BEC assistées par LLM",
+    "s": "Microsoft intègre des modèles de langage (LLM) dans les algorithmes de filtrage de Defender for Office 365 pour contrer les attaques de type Business Email Compromise (BEC) et l'ingénierie sociale complexe. Cette technologie analyse la sémantique et l'intention réelle de l'expéditeur, permettant d'i",
+    "g": "Defender for Office 365",
+    "w": "2026-W47",
+    "u": "microsoft/2026-W47.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft Purview : Extension du DLP à Microsoft 365 Copilot et surveillance des risques GenAI",
+    "s": "Microsoft Purview introduit en préversion publique l'application des stratégies de protection contre la perte de données (DLP) directement au périmètre de Microsoft 365 Copilot, complétée par de nouveaux indicateurs Insider Risk Management dédiés à l'IA générative. Ces contrôles empêchent les fuites",
+    "g": "Purview",
+    "w": "2026-W47",
+    "u": "microsoft/2026-W47.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft Intune & Windows 11 : Intégration d'Administrator Protection contre l'élévation de privilèges",
+    "s": "Microsoft intègre les paramètres de configuration d'Administrator Protection dans le catalogue de paramètres (Settings Catalog) d'Intune pour Windows 11. Cette fonctionnalité remplace le modèle UAC standard en cloisonnant les sessions d'administration : les élévations ponctuelles génèrent un compte ",
+    "g": "Intune",
+    "w": "2026-W47",
+    "u": "microsoft/2026-W47.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft Entra ID : Activation des rôles PIM et gouvernance des privilèges depuis MyAccess",
+    "s": "Microsoft fait évoluer le portail MyAccess (myaccess.microsoft.com) pour permettre l'activation directe des rôles éligibles Privileged Identity Management (PIM) sans obligation d'accéder au portail d'administration Microsoft Entra. Cette dissociation étanche entre l'activation Just-in-Time des privi",
+    "g": "Entra ID",
+    "w": "2026-W47",
+    "u": "microsoft/2026-W47.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
     "t": "Microsoft Defender for Office 365 : Disponibilité générale de l'action de remédiation « Déplacer vers la mise en quarantaine »",
     "s": "Microsoft déploie à l'échelle mondiale la nouvelle action de remédiation « Move to Quarantine » pour Microsoft Defender for Office 365 Plan 2. Accessible depuis Threat Explorer, la chasse avancée et le centre d'actions unifié, elle permet aux équipes de sécurité d'isoler un e-mail suspect directemen",
     "g": "Defender for Office 365",
@@ -238,6 +278,22 @@
     "w": "2026-W40",
     "u": "microsoft/2026-W40.html",
     "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Détournement du flux Device Code OAuth ciblant les assistants et agents de développement IA",
+    "s": "Microsoft Threat Intelligence alerte sur une adaptation du Device Code Phishing ciblant désormais les interfaces en ligne de commande des agents d'intelligence artificielle (notamment GitHub Copilot CLI). En incitant un collaborateur à saisir un code d'authentification sur le portail légitime de val",
+    "g": "Defender for Cloud Apps",
+    "w": "2026-W47",
+    "u": "menaces/2026-W47.html",
+    "sec": "Attaques et menaces"
+  },
+  {
+    "t": "Avis CERT-FR : Vulnérabilités critiques d'exécution de code à distance (RCE) dans Microsoft SharePoint",
+    "s": "Le CERT-FR a publié le 17 novembre 2026 l'avis de sécurité CERTFR-2026-AVI-1555 relatif à de multiples vulnérabilités critiques affectant Microsoft SharePoint (notamment CVE-2026-124223 et CVE-2026-124222). Liées à une désérialisation de données non approuvées, ces failles permettent à un assaillant",
+    "g": "SharePoint",
+    "w": "2026-W47",
+    "u": "menaces/2026-W47.html",
+    "sec": "Attaques et menaces"
   },
   {
     "t": "Zero-day Microsoft Outlook sous exploitation active (CVE-2026-124194) intégré au catalogue CISA KEV",

@@ -448,5 +448,65 @@
     "section": "outils",
     "week": "2026-W46",
     "title": "Microsoft Entra Private Network Connector v1.5.5130.0 : correctif de sécurité et durcissement"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W47",
+    "title": "Microsoft Security Exposure Management : Disponibilité générale (GA) au sein de Defender XDR"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W47",
+    "title": "Microsoft Defender for Office 365 : Détection et classification du phishing BEC assistées par LLM"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W47",
+    "title": "Microsoft Purview : Extension du DLP à Microsoft 365 Copilot et surveillance des risques GenAI"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W47",
+    "title": "Microsoft Intune & Windows 11 : Intégration d'Administrator Protection contre l'élévation de privilèges"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W47",
+    "title": "Microsoft Entra ID : Activation des rôles PIM et gouvernance des privilèges depuis MyAccess"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W47",
+    "title": "Détournement du flux Device Code OAuth ciblant les assistants et agents de développement IA"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W47",
+    "title": "Avis CERT-FR : Vulnérabilités critiques d'exécution de code à distance (RCE) dans Microsoft SharePoint"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W47",
+    "title": "Dark-Moon v1.7.0 : framework autonome de red teaming et pentest IA multi-environnements"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W47",
+    "title": "CredEcho : détection et triage des comptes Entra ID compromis par password spray"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W47",
+    "title": "EntraTrace : référentiel d'empreintes et de détection des outils offensifs ciblant Entra ID"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W47",
+    "title": "entra-emulator : émulateur local et autonome de Microsoft Entra ID en Go"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W47",
+    "title": "AzCLIPS v1.8 : préversion du nouveau moteur unifié pour Azure CLI et Azure PowerShell"
   }
 ]

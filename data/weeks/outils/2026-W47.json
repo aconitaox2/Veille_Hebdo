@@ -1,0 +1,82 @@
+{
+  "week": "2026-W47",
+  "date": "2026-11-22",
+  "items": [
+    {
+      "title": "Dark-Moon v1.7.0 : framework autonome de red teaming et pentest IA multi-environnements",
+      "tag": "Offensif / pentest",
+      "summary": "Développé en France par l'équipe ASC-IT et publié sous licence AGPL-3.0 le 20 novembre 2026, Dark-Moon v1.7.0 est une plateforme d'audit offensif autonome orchestrant une cinquantaine d'agents IA spécialisés. Le framework couvre les applications web, les API, les infrastructures Active Directory et cloud (Entra ID, Azure, Kubernetes) pour générer des graphes de chemins d'attaque vérifiés par preuves techniques. Il fonctionne avec des modèles de langage locaux via une passerelle de confidentialité étanche et s'intègre directement aux pipelines CI/CD et aux plateformes de supervision.",
+      "note": "Les simulations offensives de Dark-Moon se traduisent par une volumétrie anormale de requêtes d'énumération non interactives vers Microsoft Graph et les API de gestion ; elles sont repérables dans les journaux MicrosoftGraphActivityLogs et SigninLogs par la rapidité anormale des transitions d'appels et le déclenchement d'alertes UEBA sur des sessions de comptes de service ou d'identités compromises.",
+      "sources": [
+        {
+          "url": "https://github.com/ASCIT31/Dark-Moon",
+          "title": "Dépôt GitHub - ASCIT31/Dark-Moon",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "title": "CredEcho : détection et triage des comptes Entra ID compromis par password spray",
+      "tag": "Défensif / blue team",
+      "summary": "Publié par Soteria Cybersecurity (cabinet spécialisé auteur des outils de référence 365Inspect et MFArcade), CredEcho est un outil PowerShell d'investigation post-incident dédié à Microsoft Entra ID. Il comble un angle mort majeur en identifiant les comptes dont les mots de passe ont été validés avec succès par un attaquant lors d'un password spray furtif (via le flux ROPC) mais qui n'ont déclenché aucune alerte de connexion réussie, ayant été bloqués par une politique d'accès conditionnel ou un challenge MFA (codes STS 53003, 50076, 50158). CredEcho analyse ensuite les journaux d'audit pour repérer d'éventuels accès ultérieurs ou persistances sur ces identités.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://github.com/soteria-security/CredEcho",
+          "title": "Dépôt GitHub - soteria-security/CredEcho",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "title": "EntraTrace : référentiel d'empreintes et de détection des outils offensifs ciblant Entra ID",
+      "tag": "Défensif / blue team",
+      "summary": "Créé et maintenu par le chercheur Bert-Jan Pals (spécialiste de la détection cloud Microsoft et auteur de l'outil de réponse sur incident KustoHawk), EntraTrace est une base de connaissances défensive open-source dédiée aux comportements observables des outils d'attaque ciblant Entra ID. Le projet documente les User-Agents et les points de terminaison d'API Graph et Azure AD Graph sollicités par des outils comme AzureHound, AADInternals, MicroBurst ou O365Enum. Il fournit des listes d'indicateurs tenues à jour et des requêtes de chasse KQL prêtes à l'emploi pour Microsoft Sentinel et Microsoft Defender XDR.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://github.com/Bert-JanP/EntraTrace",
+          "title": "Dépôt GitHub - Bert-JanP/EntraTrace",
+          "type": "repo",
+          "domain": "github.com"
+        },
+        {
+          "url": "https://github.com/Bert-JanP/Hunting-Queries-Detection-Rules",
+          "title": "Dépôt GitHub - Hunting Queries and Detection Rules (Bert-JanP)",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "title": "entra-emulator : émulateur local et autonome de Microsoft Entra ID en Go",
+      "tag": "Logiciel PC",
+      "summary": "Conçu par Calvin Cheng dans le cadre de sa suite d'émulateurs pour l'écosystème Azure, entra-emulator est un utilitaire léger distribué sous forme d'un binaire Go unique et de conteneur, disponible notamment sur le gestionnaire de paquets Windows (winget) et Docker. Il implémente les points de terminaison OIDC et OAuth 2.0 v2.0 utilisés par la bibliothèque Microsoft Authentication Library (MSAL), émet de véritables jetons signés en RS256 et propose une API Microsoft Graph minimale en lecture seule. Cet outil permet aux consultants et développeurs de prototyper, déboguer et automatiser des flux d'authentification M365 hors-ligne sans impacter un annuaire de production ni consommer de licences.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://github.com/calvinchengx/entra-emulator",
+          "title": "Dépôt GitHub - calvinchengx/entra-emulator",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "title": "AzCLIPS v1.8 : préversion du nouveau moteur unifié pour Azure CLI et Azure PowerShell",
+      "tag": "Logiciel PC",
+      "summary": "L'équipe d'ingénierie Azure de Microsoft a mis à jour en préversion publique AzCLIPS (v1.8), le moteur d'exécution unifié développé en .NET 10 destiné à faire converger l'interface en ligne de commande Azure CLI ('az') et les modules PowerShell ('Az.*'). Ce projet résout la parité fonctionnelle entre les deux environnements d'administration en partageant les bibliothèques d'appels API sous-jacentes. Il introduit la gestion de profils de connexion nommés pour basculer rapidement entre plusieurs tenants Entra ID sans ré-authentification, prend en charge les flux sans secret (secretless) pour les pipelines CI/CD et ajoute une assistance de correction syntaxique assistée par IA.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://github.com/Azure/azclips",
+          "title": "Dépôt GitHub - Azure/azclips",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "week": "2026-W48",
+  "date": "2026-11-29",
+  "items": [
+    {
+      "title": "GraphPreConsentExplorer : cartographie des applications first-party Entra ID avec permissions pré-consenties",
+      "tag": "Offensif / pentest",
+      "summary": "Développé par le chercheur en sécurité indépendant zh54321 (connu pour des projets récents comme SharePointDumper et EntraTokenAid), GraphPreConsentExplorer a bénéficié le 24 novembre 2026 d'une mise à jour majeure de son jeu de données. L'outil répertorie désormais 359 applications officielles Microsoft (first-party) disposant de permissions pré-consenties exploitables sur l'API Microsoft Graph et compatibles avec des flux d'authentification sans secret client. Cette mise à jour intègre une interface HTML enrichie et des commandes prêtes à l'emploi pour roadtx, facilitant l'évaluation des risques liés aux abus d'applications internes Microsoft.",
+      "note": "L'exploitation de ces identifiants se repère dans les journaux d'authentification Entra ID (SignInLogs) en recherchant des connexions interactives inhabituelles utilisant des identifiants d'applications first-party atypiques, ainsi que des flux Device Code Flow anormaux qui devraient être restreints par des politiques d'accès conditionnel.",
+      "sources": [
+        {
+          "url": "https://github.com/zh54321/GraphPreConsentExplorer",
+          "title": "Dépôt officiel GitHub - zh54321/GraphPreConsentExplorer",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "title": "agentic-attack-detections : règles KQL et Sigma contre les attaques ciblant Entra ID par agents IA",
+      "tag": "Défensif / blue team",
+      "summary": "Publié le 20 novembre 2026 et enrichi le 26 novembre 2026 par l'entreprise spécialisée ThreatDefence, ce projet open-source fournit un catalogue complet de détections face à l'émergence des frameworks d'attaque pilotés par des agents IA autonomes (comme ARTEX, Cairn, PentAGI ou HexStrike). Le dépôt rassemble plus de 580 indicateurs de compromission ainsi que des règles de détection et de chasse aux menaces. Il propose des requêtes KQL natives pour Microsoft Sentinel et Microsoft Defender XDR, conçues pour neutraliser les techniques d'énumération et d'exfiltration ciblant les identités de service Entra ID et Azure Key Vault.",
+      "note": "Les requêtes KQL intégrées permettent aux équipes SOC de détecter directement dans Sentinel et Defender XDR les rafales d'appels API Microsoft Graph et les connexions suspectes de principaux de service automatisés par des agents offensifs.",
+      "sources": [
+        {
+          "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+          "title": "Dépôt GitHub - ThreatDefence/agentic-attack-detections",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "title": "CopperHound : moteur d'analyse des chemins d'attaque en Rust pour Active Directory et Entra ID",
+      "tag": "Offensif / pentest",
+      "summary": "Conçu par le chercheur en sécurité BenTheCyberOne et mis à jour fin novembre 2026 après sa publication inaugurale mi-novembre, CopperHound est une solution open-source en Rust dédiée à l'analyse de chemins d'attaque dans les annuaires d'entreprise. S'affranchissant des bases de données Neo4j traditionnelles grâce à un stockage optimisé en mémoire partagée, il ingère des millions d'objets en quelques secondes à partir de collecteurs comme AzureHound et SharpHound. Il comprend 159 requêtes prédéfinies et identifie 30 types de vulnérabilités couvrant notamment les rôles étendus et les applications déléguées dans Entra ID.",
+      "note": "La phase préliminaire nécessaire à CopperHound (la collecte AzureHound) se détecte dans Entra ID par un pic massif et inhabituel de requêtes de lecture transversales vers l'API Microsoft Graph (telles que Directory.Read.All ou RoleManagement.Read.Directory) émises par un même compte utilisateur ou principal de service.",
+      "sources": [
+        {
+          "url": "https://github.com/BenTheCyberOne/Copperhound",
+          "title": "Dépôt GitHub - BenTheCyberOne/Copperhound",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "title": "fido2_bulkenroll_entraid : outil d'enrôlement automatisé de clés FIDO2 pour Entra ID",
+      "tag": "Logiciel PC",
+      "summary": "Publié et mis à jour fin novembre 2026 par le fabricant de solutions d'authentification matérielle Token2, ce projet open-source fournit un utilitaire avec interface graphique facilitant le provisionnement en masse de clés FIDO2 dans Microsoft Entra ID. Il exploite directement la nouvelle API Microsoft Graph FIDO2 Provisioning pour enregistrer des clés physiques sans obliger chaque utilisateur à procéder lui-même à l'enrôlement initial. L'outil gère la génération de codes PIN temporaires aléatoires conformes aux exigences de sécurité, la journalisation des opérations et l'obligation pour l'utilisateur de modifier son code PIN à la première utilisation.",
+      "note": "Cette automatisation permet aux administrateurs M365 d'accélérer l'adoption de l'authentification résistante au hameçonnage (Phishing-Resistant MFA) en levant les contraintes logistiques liées au déploiement initial des clés physiques.",
+      "sources": [
+        {
+          "url": "https://github.com/token2/fido2_bulkenroll_entraid",
+          "title": "Dépôt GitHub - token2/fido2_bulkenroll_entraid",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "title": "RSigma v0.26.0 : boîte à outils Rust pour l'ingénierie de détection Sigma et le routage des logs M365",
+      "tag": "Défensif / blue team",
+      "summary": "Maintenu activement par l'éditeur Timescale, RSigma est un framework moderne en Rust dédié à l'ingénierie de détection (linter, parser, évaluateur, moteur de corrélation et compilateur de règles Sigma). La version de maintenance v0.26.0, parue le 26 novembre 2026, consolide le support des schémas d'audit cloud intégrés couvrant spécifiquement Microsoft 365, Entra ID et Azure. Grâce à son démon de streaming et ses capacités de conversion vers le langage KQL, l'outil permet d'évaluer et de traduire efficacement des règles Sigma standardisées en requêtes exécutables par Microsoft Sentinel.",
+      "note": "RSigma s'intègre parfaitement dans les chaînes CI/CD Detection-as-Code pour valider automatiquement la syntaxe et la non-régression des règles de sécurité avant leur déploiement dans les espaces de travail Microsoft Sentinel.",
+      "sources": [
+        {
+          "url": "https://github.com/timescale/rsigma",
+          "title": "Dépôt GitHub - timescale/rsigma",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    }
+  ]
+}

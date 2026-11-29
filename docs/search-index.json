@@ -1,5 +1,37 @@
 [
   {
+    "t": "Microsoft Defender XDR : Groupement d'alertes et cartographie d'entités étendue pour les détections personnalisées (Preview)",
+    "s": "Microsoft Defender XDR déploie le groupement d'alertes (Alert Grouping) et enrichit le mappage d'entités pour les règles de détection personnalisées (Custom Detection Rules). Les administrateurs peuvent désormais agréger jusqu'à 150 alertes issues d'une même règle dans un incident unique selon une p",
+    "g": "Microsoft 365",
+    "w": "2026-W48",
+    "u": "microsoft/2026-W48.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft Entra ID : Suppression réversible (« Soft Delete ») et restauration des stratégies d'accès conditionnel et emplacements nommés",
+    "s": "Microsoft introduit la prise en charge de la suppression réversible (Soft Delete) pendant une période de rétention de 30 jours pour les stratégies d'accès conditionnel et les emplacements nommés (Named Locations). Les éléments supprimés accidentellement ou malveillamment peuvent désormais être consu",
+    "g": "Conditional Access",
+    "w": "2026-W48",
+    "u": "microsoft/2026-W48.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft Entra ID : Suppression réversible (« Soft Delete ») pour les groupes de sécurité Cloud",
+    "s": "Microsoft étend la corbeille d'annuaire aux groupes de sécurité natifs du cloud, leur permettant de bénéficier d'un état de suppression réversible de 30 jours au lieu d'une suppression définitive immédiate. Pendant cette fenêtre, les propriétés du groupe, les appartenances et les liaisons applicativ",
+    "g": "Entra ID",
+    "w": "2026-W48",
+    "u": "microsoft/2026-W48.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft Intune : Accusé de réception obligatoire pour l'enregistrement Just-in-Time (JIT) lors du renouvellement Apple MDM Push",
+    "s": "Dans sa mise à jour de service, Microsoft Intune ajoute une notification d'avertissement et un accusé de réception lors de la procédure de renouvellement annuel du certificat Apple Push Notification (APNs). Cette bannière incite explicitement les administrateurs à déployer l'enregistrement Just-in-T",
+    "g": "Intune",
+    "w": "2026-W48",
+    "u": "microsoft/2026-W48.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
     "t": "Microsoft Security Exposure Management : Disponibilité générale (GA) au sein de Defender XDR",
     "s": "Microsoft annonce la disponibilité générale de Microsoft Security Exposure Management au sein du portail de sécurité unifié Defender XDR. La solution fournit une visibilité globale sur la surface d'attaque interne et externe grâce à la cartographie continue des chemins d'attaque (Attack Path Analysi",
     "g": "Microsoft 365",
@@ -278,6 +310,46 @@
     "w": "2026-W40",
     "u": "microsoft/2026-W40.html",
     "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Avis CERT-FR : Vulnérabilité critique d'exécution de code à distance dans Microsoft Office et Visio (CVE-2026-112732)",
+    "s": "Le CERT-FR a émis le 25 novembre 2026 l'avis de sécurité CERTFR-2026-AVI-1620 relatif à une vulnérabilité critique affectant Microsoft Office, en particulier le composant Visio (CVE-2026-112732). Notée avec un score CVSS maximal de 9.8, cette faille de corruption de mémoire (double libération de mém",
+    "g": "Microsoft 365",
+    "w": "2026-W48",
+    "u": "menaces/2026-W48.html",
+    "sec": "Attaques et menaces"
+  },
+  {
+    "t": "Compromission d'instances Azure API Management Classic : exfiltration massive de secrets dans le secteur de l'énergie",
+    "s": "Fin novembre 2026, des alertes de sécurité ont révélé l'exploitation active d'une vulnérabilité affectant les paliers Classic d'Azure API Management (APIM), ciblant notamment des infrastructures énergétiques critiques européennes (dont des opérateurs norvégiens). L'attaque a permis à des acteurs mal",
+    "g": "Azure",
+    "w": "2026-W48",
+    "u": "menaces/2026-W48.html",
+    "sec": "Attaques et menaces"
+  },
+  {
+    "t": "Fuite de métadonnées de tenants et d'emails d'administrateurs via l'API Microsoft Entra Connect Health",
+    "s": "Microsoft a notifié ses clients fin novembre 2026 d'un incident de sécurité touchant l'API cloud du service Microsoft Entra Connect Health, le composant surveillant la synchronisation d'identité hybride (AD FS, Entra Connect Sync et AD DS). Une faille non authentifiée côté API Microsoft a permis à d",
+    "g": "Entra ID",
+    "w": "2026-W48",
+    "u": "menaces/2026-W48.html",
+    "sec": "Attaques et menaces"
+  },
+  {
+    "t": "Retrait des alertes classiques RCE et Pass-the-Hash dans Defender for Identity : migration impérative vers l'Advanced Hunting",
+    "s": "Conformément à la directive MC1552387, Microsoft a finalisé fin novembre 2026 le décommissionnement de deux alertes classiques historiques dans Microsoft Defender for Identity (MDI) : les tentatives d'exécution de code à distance (RCE) et l'usurpation d'identité par Pass-the-Hash. Ce retrait transfè",
+    "g": "Defender for Identity",
+    "w": "2026-W48",
+    "u": "menaces/2026-W48.html",
+    "sec": "Attaques et menaces"
+  },
+  {
+    "t": "Vulnérabilité critique d'élévation de privilèges dans Azure App Service for Linux (CVE-2026-109484, CVSS 10.0)",
+    "s": "Le NVD a référencé le 24 novembre 2026 la vulnérabilité CVE-2026-109484 classée au niveau maximal de sévérité (CVSS 10.0) affectant Azure App Service pour Linux. Causée par une absence de neutralisation d'éléments spéciaux (CWE-75 Special Element Injection), cette faiblesse permettait à un attaquant",
+    "g": "Azure",
+    "w": "2026-W48",
+    "u": "menaces/2026-W48.html",
+    "sec": "Attaques et menaces"
   },
   {
     "t": "Détournement du flux Device Code OAuth ciblant les assistants et agents de développement IA",

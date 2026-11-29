@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Nouveautés Microsoft – 2026-W48 · Veille cyber &amp; Microsoft 365</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Veille cyber &amp; Microsoft 365</a>
+    <nav>
+      <a href="../index.html" >Accueil</a>
+      <a href="../microsoft/index.html" class="on">Nouveautés Microsoft</a><a href="../menaces/index.html" >Attaques et menaces</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumb"><a href="index.html">Nouveautés Microsoft</a> / Semaine 48</p>
+<h1>Nouveautés Microsoft <span class="muted">· semaine 48</span></h1>
+
+<article class="item">
+  <span class="tag">Microsoft 365</span>
+  <h3>Microsoft Defender XDR : Groupement d&#39;alertes et cartographie d&#39;entités étendue pour les détections personnalisées (Preview)</h3>
+  <p>Microsoft Defender XDR déploie le groupement d&#39;alertes (Alert Grouping) et enrichit le mappage d&#39;entités pour les règles de détection personnalisées (Custom Detection Rules). Les administrateurs peuvent désormais agréger jusqu&#39;à 150 alertes issues d&#39;une même règle dans un incident unique selon une plage horaire et des colonnes de correspondance, tout en liant jusqu&#39;à quatre identifiants par type d&#39;entité. Cette évolution réduit drastiquement la fatigue d&#39;alerte des analystes SOC ; le consultant doit auditer les règles KQL existantes dans Defender XDR pour activer ce regroupement dans les paramètres d&#39;incident et affiner les critères d&#39;association.</p>
+  
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/defender-xdr/custom-detection-rules" target="_blank" rel="noopener noreferrer nofollow">Create custom detection rules in Microsoft Defender XDR</a><span class="dom">learn.microsoft.com</span></li><li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/defender-xdr/whats-new" target="_blank" rel="noopener noreferrer nofollow">What&#39;s new in Microsoft Defender XDR</a><span class="dom">learn.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Conditional Access</span>
+  <h3>Microsoft Entra ID : Suppression réversible (« Soft Delete ») et restauration des stratégies d&#39;accès conditionnel et emplacements nommés</h3>
+  <p>Microsoft introduit la prise en charge de la suppression réversible (Soft Delete) pendant une période de rétention de 30 jours pour les stratégies d&#39;accès conditionnel et les emplacements nommés (Named Locations). Les éléments supprimés accidentellement ou malveillamment peuvent désormais être consultés et restaurés dans leur configuration exacte via le centre d&#39;administration Entra ou l&#39;API Microsoft Graph. Pour l&#39;administrateur, cette fonctionnalité supprime le cauchemar de devoir réécrire des règles complexes après une erreur de manipulation ; il est recommandé de tester la restauration en mode « Report-only » et de valider les droits délégués nécessaires à ces opérations de secours.</p>
+  
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/entra/fundamentals/whats-new" target="_blank" rel="noopener noreferrer nofollow">Archive for Microsoft Entra releases and announcements</a><span class="dom">learn.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Entra ID</span>
+  <h3>Microsoft Entra ID : Suppression réversible (« Soft Delete ») pour les groupes de sécurité Cloud</h3>
+  <p>Microsoft étend la corbeille d&#39;annuaire aux groupes de sécurité natifs du cloud, leur permettant de bénéficier d&#39;un état de suppression réversible de 30 jours au lieu d&#39;une suppression définitive immédiate. Pendant cette fenêtre, les propriétés du groupe, les appartenances et les liaisons applicatives sont conservées et restaurables depuis le portail Entra ou Microsoft Graph. Pour le consultant, cette avancée évite les ruptures de service brutales lorsqu&#39;un groupe utilisé pour attribuer des licences, des rôles ou du filtrage d&#39;accès est supprimé par erreur ; il convient d&#39;intégrer cette procédure dans les runbooks de gestion des incidents d&#39;identité.</p>
+  
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/entra/fundamentals/whats-new" target="_blank" rel="noopener noreferrer nofollow">Archive for Microsoft Entra releases and announcements</a><span class="dom">learn.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Intune</span>
+  <h3>Microsoft Intune : Accusé de réception obligatoire pour l&#39;enregistrement Just-in-Time (JIT) lors du renouvellement Apple MDM Push</h3>
+  <p>Dans sa mise à jour de service, Microsoft Intune ajoute une notification d&#39;avertissement et un accusé de réception lors de la procédure de renouvellement annuel du certificat Apple Push Notification (APNs). Cette bannière incite explicitement les administrateurs à déployer l&#39;enregistrement Just-in-Time (JIT) sur iOS et iPadOS pour anticiper la transition vers l&#39;enrôlement web obligatoire sur les appareils BYOD. Le consultant doit planifier la révision de ses profils d&#39;enrôlement Apple, vérifier l&#39;intégration de Microsoft Authenticator comme courtier d&#39;identité et tester le flux JIT afin d&#39;éviter tout blocage lors des futurs cycles de vie des terminaux mobiles.</p>
+  
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/intune/whats-new/in-development" target="_blank" rel="noopener noreferrer nofollow">In development - Microsoft Intune</a><span class="dom">learn.microsoft.com</span></li><li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/intune/whats-new/" target="_blank" rel="noopener noreferrer nofollow">What&#39;s new in Microsoft Intune</a><span class="dom">learn.microsoft.com</span></li>
+  </ul>
+</article>
+</main>
+<footer class="wrap foot">Récaps générés par IA à partir des sources citées. Mise à jour chaque dimanche.</footer>
+
+</body>
+</html>

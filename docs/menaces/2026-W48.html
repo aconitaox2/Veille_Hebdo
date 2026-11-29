@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Attaques et menaces – 2026-W48 · Veille cyber &amp; Microsoft 365</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Veille cyber &amp; Microsoft 365</a>
+    <nav>
+      <a href="../index.html" >Accueil</a>
+      <a href="../microsoft/index.html" >Nouveautés Microsoft</a><a href="../menaces/index.html" class="on">Attaques et menaces</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumb"><a href="index.html">Attaques et menaces</a> / Semaine 48</p>
+<h1>Attaques et menaces <span class="muted">· semaine 48</span></h1>
+
+<article class="item">
+  <span class="tag">Microsoft 365</span>
+  <h3>Avis CERT-FR : Vulnérabilité critique d&#39;exécution de code à distance dans Microsoft Office et Visio (CVE-2026-112732)</h3>
+  <p>Le CERT-FR a émis le 25 novembre 2026 l&#39;avis de sécurité CERTFR-2026-AVI-1620 relatif à une vulnérabilité critique affectant Microsoft Office, en particulier le composant Visio (CVE-2026-112732). Notée avec un score CVSS maximal de 9.8, cette faille de corruption de mémoire (double libération de mémoire / double free) permet à un attaquant non authentifié d&#39;exécuter du code arbitraire à distance via le réseau. Le risque est particulièrement élevé pour les parcs Microsoft 365 Apps for Enterprise et Office LTSC car l&#39;analyse ou l&#39;ouverture automatique de fichiers piégés (.vsdx, .vsd) peut déclencher la charge sans interaction avancée de l&#39;utilisateur.</p>
+  <div class="note"><strong>Se protéger et détecter :</strong> Déployer en urgence les mises à jour Microsoft 365 Apps et Office LTSC sur l&#39;ensemble du parc de postes. Côté détection, surveiller dans Defender for Endpoint les lancements suspects de sous-processus par les exécutables de la suite bureautique à l&#39;aide de la requête KQL : `DeviceProcessEvents | where InitiatingProcessFileName in~ (&#34;visio.exe&#34;, &#34;winword.exe&#34;, &#34;excel.exe&#34;) and FileName in~ (&#34;powershell.exe&#34;, &#34;cmd.exe&#34;, &#34;wscript.exe&#34;, &#34;cscript.exe&#34;)`.</div>
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1620/" target="_blank" rel="noopener noreferrer nofollow">Avis CERT-FR CERTFR-2026-AVI-1620 : Vulnérabilité dans Microsoft Office</a><span class="dom">cert.cyber.gouv.fr</span></li><li><span class="stype">officielle</span><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112732" target="_blank" rel="noopener noreferrer nofollow">Microsoft Security Response Center - CVE-2026-112732 Advisory</a><span class="dom">msrc.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Azure</span>
+  <h3>Compromission d&#39;instances Azure API Management Classic : exfiltration massive de secrets dans le secteur de l&#39;énergie</h3>
+  <p>Fin novembre 2026, des alertes de sécurité ont révélé l&#39;exploitation active d&#39;une vulnérabilité affectant les paliers Classic d&#39;Azure API Management (APIM), ciblant notamment des infrastructures énergétiques critiques européennes (dont des opérateurs norvégiens). L&#39;attaque a permis à des acteurs malveillants d&#39;extraire directement du plan de gestion des secrets stockés en clair : valeurs nommées (Named Values), secrets clients OpenID Connect, clés de souscription et jetons d&#39;administration d&#39;API. L&#39;attaque contourne les contrôles périmétriques habituels en ciblant directement le plan de contrôle des architectures cloud hybrides.</p>
+  <div class="note"><strong>Se protéger et détecter :</strong> Migrer impérativement les instances APIM vers les tiers v2, externaliser l&#39;ensemble des secrets vers Azure Key Vault avec des identités managées (Managed Identities), et auditer les accès récents via Azure Activity : `AzureActivity | where OperationNameValue has &#34;Microsoft.ApiManagement/service&#34; and ActivityStatusValue == &#34;Success&#34;`.</div>
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://msrc.microsoft.com/update-guide/" target="_blank" rel="noopener noreferrer nofollow">Microsoft Security Update Guide - Azure Security Bulletins</a><span class="dom">msrc.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Entra ID</span>
+  <h3>Fuite de métadonnées de tenants et d&#39;emails d&#39;administrateurs via l&#39;API Microsoft Entra Connect Health</h3>
+  <p>Microsoft a notifié ses clients fin novembre 2026 d&#39;un incident de sécurité touchant l&#39;API cloud du service Microsoft Entra Connect Health, le composant surveillant la synchronisation d&#39;identité hybride (AD FS, Entra Connect Sync et AD DS). Une faille non authentifiée côté API Microsoft a permis à des tiers d&#39;accéder en lecture seule aux métadonnées des tenants et surtout aux listes d&#39;adresses de messagerie des administrateurs et contacts techniques. Ces informations permettent aux attaquants de cartographier avec précision les architectures d&#39;identité hybride et de concevoir des campagnes de spear-phishing ultra-ciblées contre les comptes à hauts privilèges.</p>
+  <div class="note"><strong>Se protéger et détecter :</strong> Renforcer la protection des comptes d&#39;administration avec une politique Conditional Access imposant une force d&#39;authentification résistante au phishing (Passkeys FIDO2 / Windows Hello) et restreignant l&#39;accès aux postes conformes (Intune). Chasser d&#39;éventuelles tentatives de connexion anormales ciblant ces adresses administratives : `SigninLogs | where UserPrincipalName in (ComptesAdmins) and RiskLevelDuringSignIn in (&#34;medium&#34;, &#34;high&#34;)`.</div>
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/azure/service-health/overview" target="_blank" rel="noopener noreferrer nofollow">Azure Service Health - Security and Incident Communications</a><span class="dom">learn.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Defender for Identity</span>
+  <h3>Retrait des alertes classiques RCE et Pass-the-Hash dans Defender for Identity : migration impérative vers l&#39;Advanced Hunting</h3>
+  <p>Conformément à la directive MC1552387, Microsoft a finalisé fin novembre 2026 le décommissionnement de deux alertes classiques historiques dans Microsoft Defender for Identity (MDI) : les tentatives d&#39;exécution de code à distance (RCE) et l&#39;usurpation d&#39;identité par Pass-the-Hash. Ce retrait transfère entièrement la responsabilité de la couverture de ces techniques d&#39;escalade latérale vers Microsoft Defender for Endpoint et vers des règles de détection personnalisées à créer manuellement dans l&#39;Advanced Hunting. Les organisations n&#39;ayant pas ajusté leurs règles risquent un angle mort critique sur les attaques Active Directory internes.</p>
+  <div class="note"><strong>Se protéger et détecter :</strong> Créer immédiatement des règles de détection personnalisées dans le portale Defender XDR sur la base de la table `IdentityDirectoryEvents` pour les mouvements latéraux, et vérifier que l&#39;ensemble des contrôleurs de domaine et serveurs de rebond disposent du capteur Defender for Endpoint actif pour combler le relais Pass-the-Hash.</div>
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/defender-for-identity/whats-new" target="_blank" rel="noopener noreferrer nofollow">What&#39;s new in Microsoft Defender for Identity</a><span class="dom">learn.microsoft.com</span></li><li><span class="stype">officielle</span><a href="https://login.microsoftonline.com/common/oauth2/v2.0/authorize?client_id=618dd325-23f6-4b6f-8380-4df78026e39b&amp;redirect_uri=https%3A%2F%2Fadmin.cloud.microsoft%2Flanding&amp;response_type=code%20id_token&amp;scope=openid%20profile&amp;response_mode=form_post&amp;nonce=639315899204777186.YjI1ZGZhY2YtMDgwZS00NzIyLWEzMTgtZDJjNmViZWExMDUyMjAwZDFiNTQtZGUzNC00ZTQ3LWFiMjktODE0MzdiYTQ1ZmQ1&amp;ui_locales=&amp;mkt=&amp;claims=%7B%22id_token%22%3A%7B%22xms_cc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&amp;state=hJrt-GjACcL3TAUS3fLY5syON4lqpHAbFqcfytHB_lXKQdqeF5CUmHQzSDjcvKxbK-VC9dXE8yZfRSWsBg6KbrLjWQt6lDe8e414fIj1qhNkhLQbEGc1Gs23Y3B89HP7GAcbBKNTeNseIJSlaqJ_e_Itj-RGT7cQvEYjYVC7m1y2kMcuyUkM-eavL25UdQ7xpfOOcj0xJAAsbggb8aq1tey1YELk5YhZtu9Oyg0Vxs9uxCBgVTIUUg_3AY0iPTGpMX1RrsA5qEWby8LbgEiUUJ_sTiiPupoPUwozfiM0tMrGa0FeIJ74vDPyUxWgJlvhAn06wP2qcxZTMbjSrltwbvSw1R8IijvDNkYm7vPhHP0HoE7Dky3nhJsakxVQXfAJGXOZWCgl94AZMw8F_QmrHZF88URvXOz4nDhU5Jp87z-xgao7lvISI_Mr4F-zQDJnAjHPFN2B26Lvg5UGVhWwKg&amp;x-client-SKU=ID_NET8_0&amp;x-client-ver=8.19.2.0" target="_blank" rel="noopener noreferrer nofollow">Microsoft 365 Message Center - MC1552387</a><span class="dom">login.microsoftonline.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Azure</span>
+  <h3>Vulnérabilité critique d&#39;élévation de privilèges dans Azure App Service for Linux (CVE-2026-109484, CVSS 10.0)</h3>
+  <p>Le NVD a référencé le 24 novembre 2026 la vulnérabilité CVE-2026-109484 classée au niveau maximal de sévérité (CVSS 10.0) affectant Azure App Service pour Linux. Causée par une absence de neutralisation d&#39;éléments spéciaux (CWE-75 Special Element Injection), cette faiblesse permettait à un attaquant réseau non authentifié d&#39;obtenir une élévation de privilèges complète sur le socle PaaS sous-jacent. Bien que Microsoft ait déployé le correctif à l&#39;échelle de son infrastructure sans action requise côté client, l&#39;existence de cette faille rappelle l&#39;importance de durcir le cloisonnement des applications web exposées sur le cloud public.</p>
+  <div class="note"><strong>Se protéger et détecter :</strong> Pour limiter le rayon d&#39;impact en cas de compromission sur un environnement PaaS mutualisé, privilégier des déploiements App Service Environment (ASE) isolés pour les services manipulant des données sensibles et activer Microsoft Defender for App Service afin de bloquer les attaques de niveau conteneur et les tentatives de scan réseau sortant.</div>
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109484" target="_blank" rel="noopener noreferrer nofollow">Microsoft Security Response Center - CVE-2026-109484</a><span class="dom">msrc.microsoft.com</span></li>
+  </ul>
+</article>
+</main>
+<footer class="wrap foot">Récaps générés par IA à partir des sources citées. Mise à jour chaque dimanche.</footer>
+
+</body>
+</html>

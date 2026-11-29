@@ -508,5 +508,75 @@
     "section": "outils",
     "week": "2026-W47",
     "title": "AzCLIPS v1.8 : préversion du nouveau moteur unifié pour Azure CLI et Azure PowerShell"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W48",
+    "title": "Microsoft Defender XDR : Groupement d'alertes et cartographie d'entités étendue pour les détections personnalisées (Preview)"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W48",
+    "title": "Microsoft Entra ID : Suppression réversible (« Soft Delete ») et restauration des stratégies d'accès conditionnel et emplacements nommés"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W48",
+    "title": "Microsoft Entra ID : Suppression réversible (« Soft Delete ») pour les groupes de sécurité Cloud"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W48",
+    "title": "Microsoft Intune : Accusé de réception obligatoire pour l'enregistrement Just-in-Time (JIT) lors du renouvellement Apple MDM Push"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W48",
+    "title": "Avis CERT-FR : Vulnérabilité critique d'exécution de code à distance dans Microsoft Office et Visio (CVE-2026-112732)"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W48",
+    "title": "Compromission d'instances Azure API Management Classic : exfiltration massive de secrets dans le secteur de l'énergie"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W48",
+    "title": "Fuite de métadonnées de tenants et d'emails d'administrateurs via l'API Microsoft Entra Connect Health"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W48",
+    "title": "Retrait des alertes classiques RCE et Pass-the-Hash dans Defender for Identity : migration impérative vers l'Advanced Hunting"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W48",
+    "title": "Vulnérabilité critique d'élévation de privilèges dans Azure App Service for Linux (CVE-2026-109484, CVSS 10.0)"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W48",
+    "title": "GraphPreConsentExplorer : cartographie des applications first-party Entra ID avec permissions pré-consenties"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W48",
+    "title": "agentic-attack-detections : règles KQL et Sigma contre les attaques ciblant Entra ID par agents IA"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W48",
+    "title": "CopperHound : moteur d'analyse des chemins d'attaque en Rust pour Active Directory et Entra ID"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W48",
+    "title": "fido2_bulkenroll_entraid : outil d'enrôlement automatisé de clés FIDO2 pour Entra ID"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W48",
+    "title": "RSigma v0.26.0 : boîte à outils Rust pour l'ingénierie de détection Sigma et le routage des logs M365"
   }
 ]

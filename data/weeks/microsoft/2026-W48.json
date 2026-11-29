@@ -1,0 +1,74 @@
+{
+  "week": "2026-W48",
+  "date": "2026-11-29",
+  "items": [
+    {
+      "title": "Microsoft Defender XDR : Groupement d'alertes et cartographie d'entités étendue pour les détections personnalisées (Preview)",
+      "tag": "Microsoft 365",
+      "summary": "Microsoft Defender XDR déploie le groupement d'alertes (Alert Grouping) et enrichit le mappage d'entités pour les règles de détection personnalisées (Custom Detection Rules). Les administrateurs peuvent désormais agréger jusqu'à 150 alertes issues d'une même règle dans un incident unique selon une plage horaire et des colonnes de correspondance, tout en liant jusqu'à quatre identifiants par type d'entité. Cette évolution réduit drastiquement la fatigue d'alerte des analystes SOC ; le consultant doit auditer les règles KQL existantes dans Defender XDR pour activer ce regroupement dans les paramètres d'incident et affiner les critères d'association.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/defender-xdr/custom-detection-rules",
+          "title": "Create custom detection rules in Microsoft Defender XDR",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
+          "title": "What's new in Microsoft Defender XDR",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Entra ID : Suppression réversible (« Soft Delete ») et restauration des stratégies d'accès conditionnel et emplacements nommés",
+      "tag": "Conditional Access",
+      "summary": "Microsoft introduit la prise en charge de la suppression réversible (Soft Delete) pendant une période de rétention de 30 jours pour les stratégies d'accès conditionnel et les emplacements nommés (Named Locations). Les éléments supprimés accidentellement ou malveillamment peuvent désormais être consultés et restaurés dans leur configuration exacte via le centre d'administration Entra ou l'API Microsoft Graph. Pour l'administrateur, cette fonctionnalité supprime le cauchemar de devoir réécrire des règles complexes après une erreur de manipulation ; il est recommandé de tester la restauration en mode « Report-only » et de valider les droits délégués nécessaires à ces opérations de secours.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+          "title": "Archive for Microsoft Entra releases and announcements",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Entra ID : Suppression réversible (« Soft Delete ») pour les groupes de sécurité Cloud",
+      "tag": "Entra ID",
+      "summary": "Microsoft étend la corbeille d'annuaire aux groupes de sécurité natifs du cloud, leur permettant de bénéficier d'un état de suppression réversible de 30 jours au lieu d'une suppression définitive immédiate. Pendant cette fenêtre, les propriétés du groupe, les appartenances et les liaisons applicatives sont conservées et restaurables depuis le portail Entra ou Microsoft Graph. Pour le consultant, cette avancée évite les ruptures de service brutales lorsqu'un groupe utilisé pour attribuer des licences, des rôles ou du filtrage d'accès est supprimé par erreur ; il convient d'intégrer cette procédure dans les runbooks de gestion des incidents d'identité.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+          "title": "Archive for Microsoft Entra releases and announcements",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Intune : Accusé de réception obligatoire pour l'enregistrement Just-in-Time (JIT) lors du renouvellement Apple MDM Push",
+      "tag": "Intune",
+      "summary": "Dans sa mise à jour de service, Microsoft Intune ajoute une notification d'avertissement et un accusé de réception lors de la procédure de renouvellement annuel du certificat Apple Push Notification (APNs). Cette bannière incite explicitement les administrateurs à déployer l'enregistrement Just-in-Time (JIT) sur iOS et iPadOS pour anticiper la transition vers l'enrôlement web obligatoire sur les appareils BYOD. Le consultant doit planifier la révision de ses profils d'enrôlement Apple, vérifier l'intégration de Microsoft Authenticator comme courtier d'identité et tester le flux JIT afin d'éviter tout blocage lors des futurs cycles de vie des terminaux mobiles.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/intune/whats-new/in-development",
+          "title": "In development - Microsoft Intune",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/intune/whats-new/",
+          "title": "What's new in Microsoft Intune",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        }
+      ]
+    }
+  ]
+}

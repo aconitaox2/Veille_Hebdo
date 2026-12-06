@@ -578,5 +578,60 @@
     "section": "outils",
     "week": "2026-W48",
     "title": "RSigma v0.26.0 : boîte à outils Rust pour l'ingénierie de détection Sigma et le routage des logs M365"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W49",
+    "title": "Microsoft Entra ID : Protection contre la suppression définitive (« Hard Deletion Protection ») et sauvegarde Premium (Preview)"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W49",
+    "title": "Microsoft Intune : Prise en charge des applications déclaratives Apple DDM en libre-service dans le Portail d'entreprise"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W49",
+    "title": "Microsoft Defender for Endpoint : Analyse de la mémoire Linux (GA) et protection anti-altération en mode audit par défaut"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W49",
+    "title": "Attaques 0-clic « ReLeak » dans Microsoft 365 Copilot : exfiltration discrète de données d'entreprise par injection de prompt"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W49",
+    "title": "Alerte CERT-FR et intégration CISA KEV : obligation de renouvellement des secrets exposés suite à la faille critique Azure API Management (CVE-2026-139934)"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W49",
+    "title": "Compromission de chaîne logistique logicielle : des installeurs SoftwareOK trojanisés pour déployer un RAT sur les endpoints Windows"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W49",
+    "title": "Maester v3.0 : refonte majeure du moteur de test et d'audit de sécurité Microsoft 365 et Entra ID"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W49",
+    "title": "GSATraceRT : disponibilité générale de l'outil de diagnostic réseau pour Microsoft Entra Private Access"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W49",
+    "title": "ArtexPot : framework de leurres et de contre-neutralisation face aux agents offensifs autonomes ARTEX"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W49",
+    "title": "Entrabot : serveur de référence Microsoft pour assigner des identités Entra Agent ID aux agents locaux"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W49",
+    "title": "csprecon : scanner de découverte de surface d'attaque et de domaines via les politiques CSP"
   }
 ]

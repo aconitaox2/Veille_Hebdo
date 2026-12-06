@@ -1,0 +1,94 @@
+{
+  "week": "2026-W49",
+  "date": "2026-12-06",
+  "items": [
+    {
+      "title": "Maester v3.0 : refonte majeure du moteur de test et d'audit de sécurité Microsoft 365 et Entra ID",
+      "tag": "Défensif / blue team",
+      "summary": "Développé sous l'égide de Merill Fernando (Product Manager chez Microsoft) et soutenu par une communauté open source très active depuis 2024, le framework d'évaluation de sécurité Maester franchit un cap avec sa version 3.0 stable publiée le 1er décembre 2026. Cette mouture abandonne la dépendance historique à Pester pour intégrer son propre moteur d'exécution natif sous PowerShell 7.4+, incorporant directement ses 914 tests au sein du module. Elle apporte une refonte visuelle des rapports axée sur l'ordre de priorité des remédiations et introduit les « Maester Packs », incluant l'évaluation Zero Trust officielle de Microsoft.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://maester.dev/blog/maester-3-0",
+          "title": "Maester 3.0 is here - Maester.dev",
+          "type": "officielle",
+          "domain": "maester.dev"
+        },
+        {
+          "url": "https://github.com/maester365/maester",
+          "title": "Dépôt GitHub maester365/maester",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "title": "GSATraceRT : disponibilité générale de l'outil de diagnostic réseau pour Microsoft Entra Private Access",
+      "tag": "Logiciel PC",
+      "summary": "Officialisé en disponibilité générale (GA) par Microsoft le 2 décembre 2026 dans les nouveautés Entra, GSATraceRT (GsaTracert.exe) est l'utilitaire de diagnostic réseau natif intégré au client Windows Global Secure Access. Développé et maintenu par les équipes produit d'ingénierie réseau de Microsoft, cet outil CLI permet aux administrateurs de diagnostiquer finement la connectivité vers les applications d'entreprise protégées par Entra Private Access. Il analyse chaque saut réseau, identifie avec exactitude le point de présence Edge (PoP) sollicité et isole les goulets d'étranglement de latence RTT le long du tunnel sécurisé.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459",
+          "title": "What's new in Microsoft Entra: December 2026 - Microsoft Community Hub",
+          "type": "officielle",
+          "domain": "techcommunity.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "ArtexPot : framework de leurres et de contre-neutralisation face aux agents offensifs autonomes ARTEX",
+      "tag": "Défensif / blue team",
+      "summary": "Publié sur GitHub et documenté début décembre 2026 par le cabinet de recherche NebuSec (Nebula Security), ArtexPot est un ensemble open source de sept architectures de honeypots conçues spécifiquement pour contrer le framework offensif IA ARTEX. Alors que les agents ARTEX automatisent l'intrusion et le pillage de données à vitesse machine, ArtexPot tire parti de leur propension à consommer et exécuter aveuglément les artefacts rencontrés (dépôts de code, fausses sauvegardes, payloads d'exploitation). Lors des bancs d'essai de NebuSec, les leurres sont parvenus à obtenir une exécution de code avec privilèges root au sein de l'environnement conteneurisé de l'attaquant dans 92 % des cas, inversant ainsi le rapport de force.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://github.com/NebuSec/ArtexPot",
+          "title": "Dépôt GitHub NebuSec/ArtexPot",
+          "type": "repo",
+          "domain": "github.com"
+        },
+        {
+          "url": "https://www.darkreading.com/threat-intelligence/artexpot-looks-to-turn-tables-on-ai-pen-testing-tool",
+          "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool - Dark Reading",
+          "type": "article",
+          "domain": "darkreading.com"
+        }
+      ]
+    },
+    {
+      "title": "Entrabot : serveur de référence Microsoft pour assigner des identités Entra Agent ID aux agents locaux",
+      "tag": "Logiciel PC",
+      "summary": "Publié le 4 décembre 2026 par Microsoft sur son GitHub officiel (version v0.3.1), Entrabot est un serveur en Python implémentant le protocole Model Context Protocol (MCP) pour servir de pont d'intégration à Microsoft Agent 365 et Entra Agent ID. Conçu par les équipes identité de Microsoft, le projet permet de doter un agent IA exécuté localement (via Claude Code ou Copilot CLI) de sa propre identité d'agent (Agent User) dans Microsoft Entra ID. L'agent peut ainsi interagir de manière cloisonnée et autonome avec Teams, Outlook ou les fichiers SharePoint du tenant, tout en inscrivant l'ensemble de ses requêtes et accès sous son propre Object ID dans les journaux d'audit de l'organisation.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://github.com/microsoft/entrabot",
+          "title": "Dépôt GitHub microsoft/entrabot",
+          "type": "repo",
+          "domain": "github.com"
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459",
+          "title": "What's new in Microsoft Entra: December 2026 - Microsoft Community Hub",
+          "type": "officielle",
+          "domain": "techcommunity.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "csprecon : scanner de découverte de surface d'attaque et de domaines via les politiques CSP",
+      "tag": "OSINT",
+      "summary": "Maintenu activement par le chercheur en sécurité Edoardo Ottavianelli (spécialiste reconnu de l'outillage de reconnaissance sous Go) et mis à jour le 4 décembre 2026, csprecon est un utilitaire d'OSINT et de cartographie de surface d'attaque externe (EASM). L'outil analyse en masse les en-têtes Content Security Policy (CSP) exposés par des cibles web afin d'y identifier les domaines, sous-domaines et services tiers implicitement autorisés, tout en évaluant la présence de mécanismes de contournement connus. Il supporte le filtrage de domaines, les plages CIDR, le multithreading paramétrable et l'export JSON pour alimenter les chaînes de veille d'exposition.",
+      "note": "L'utilisation de csprecon génère une rafale de requêtes HTTP GET/HEAD vers les points d'entrée web d'une organisation, souvent caractérisée par une forte concurrence depuis une même adresse IP et l'absence de requêtes associées pour les ressources statiques. Elle se détecte au niveau des WAF et reverse proxies par des règles de limitation de débit (rate limiting) et par la surveillance d'anomalies de volumétrie sur les requêtes ne chargeant que les en-têtes de réponse.",
+      "sources": [
+        {
+          "url": "https://github.com/edoardottt/csprecon",
+          "title": "Dépôt GitHub edoardottt/csprecon",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    }
+  ]
+}

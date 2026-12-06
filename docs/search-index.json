@@ -1,5 +1,29 @@
 [
   {
+    "t": "Microsoft Entra ID : Protection contre la suppression définitive (« Hard Deletion Protection ») et sauvegarde Premium (Preview)",
+    "s": "Microsoft lance en préversion publique la « Hard Deletion Protection », un mécanisme empêchant la suppression définitive immédiate des objets critiques (tels que les identités d'agents) durant 7 jours après une suppression réversible (soft delete), facilitant ainsi leur restauration en cas de compro",
+    "g": "Entra ID",
+    "w": "2026-W49",
+    "u": "microsoft/2026-W49.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft Intune : Prise en charge des applications déclaratives Apple DDM en libre-service dans le Portail d'entreprise",
+    "s": "L'application Portail d'entreprise pour iOS/iPadOS prend désormais en charge les applications gérées via la gestion déclarative des terminaux Apple (DDM) et configurées avec une assignation de type « Disponible », qu'il s'agisse d'applications d'entreprise internes (LOB) ou issues du programme d'ach",
+    "g": "Intune",
+    "w": "2026-W49",
+    "u": "microsoft/2026-W49.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft Defender for Endpoint : Analyse de la mémoire Linux (GA) et protection anti-altération en mode audit par défaut",
+    "s": "Microsoft Defender for Endpoint officialise la disponibilité générale (GA) de la fonctionnalité « Memory Scan » pour Linux, permettant d'inspecter la mémoire vive des processus à la recherche de menaces et comportements malveillants résidents en mémoire sans persistance sur disque. En parallèle, Mic",
+    "g": "Defender for Endpoint",
+    "w": "2026-W49",
+    "u": "microsoft/2026-W49.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
     "t": "Microsoft Defender XDR : Groupement d'alertes et cartographie d'entités étendue pour les détections personnalisées (Preview)",
     "s": "Microsoft Defender XDR déploie le groupement d'alertes (Alert Grouping) et enrichit le mappage d'entités pour les règles de détection personnalisées (Custom Detection Rules). Les administrateurs peuvent désormais agréger jusqu'à 150 alertes issues d'une même règle dans un incident unique selon une p",
     "g": "Microsoft 365",
@@ -310,6 +334,30 @@
     "w": "2026-W40",
     "u": "microsoft/2026-W40.html",
     "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Attaques 0-clic « ReLeak » dans Microsoft 365 Copilot : exfiltration discrète de données d'entreprise par injection de prompt",
+    "s": "Des chercheurs en sécurité ont dévoilé « ReLeak », un ensemble de vulnérabilités zero-click (dont la faille CVE-2026-118743) contournant les mécanismes de protection contre les injections de prompt dans Microsoft 365 Copilot. En envoyant un courriel malveillant contenant des invites dissimulées, l'a",
+    "g": "Microsoft 365",
+    "w": "2026-W49",
+    "u": "menaces/2026-W49.html",
+    "sec": "Attaques et menaces"
+  },
+  {
+    "t": "Alerte CERT-FR et intégration CISA KEV : obligation de renouvellement des secrets exposés suite à la faille critique Azure API Management (CVE-2026-139934)",
+    "s": "L'ANSSI (CERT-FR) a émis l'avis CERTFR-2026-AVI-1674 et la CISA a intégré d'urgence la faille CVE-2026-139934 (CVSS 9.8) à son catalogue de vulnérabilités activement exploitées (KEV). Cette vulnérabilité d'autorisation incorrecte sur les instances Azure API Management Classic permettait à un attaqua",
+    "g": "Azure",
+    "w": "2026-W49",
+    "u": "menaces/2026-W49.html",
+    "sec": "Attaques et menaces"
+  },
+  {
+    "t": "Compromission de chaîne logistique logicielle : des installeurs SoftwareOK trojanisés pour déployer un RAT sur les endpoints Windows",
+    "s": "Microsoft Threat Intelligence a documenté une attaque supply chain sophistiquée ciblant les installeurs et canaux de mise à jour officiels des utilitaires populaires SoftwareOK (Q-Dir et DesktopOK). Des attaquants ont altéré les binaires légitimes pour y incorporer un cheval de Troie d'accès à dista",
+    "g": "Defender for Endpoint",
+    "w": "2026-W49",
+    "u": "menaces/2026-W49.html",
+    "sec": "Attaques et menaces"
   },
   {
     "t": "Avis CERT-FR : Vulnérabilité critique d'exécution de code à distance dans Microsoft Office et Visio (CVE-2026-112732)",

@@ -1,0 +1,60 @@
+{
+  "week": "2026-W49",
+  "date": "2026-12-06",
+  "items": [
+    {
+      "title": "Microsoft Entra ID : Protection contre la suppression définitive (« Hard Deletion Protection ») et sauvegarde Premium (Preview)",
+      "tag": "Entra ID",
+      "summary": "Microsoft lance en préversion publique la « Hard Deletion Protection », un mécanisme empêchant la suppression définitive immédiate des objets critiques (tels que les identités d'agents) durant 7 jours après une suppression réversible (soft delete), facilitant ainsi leur restauration en cas de compromission ou d'erreur. Conjointement, l'offre Entra Backup and Recovery Premium est introduite, étendant la rétention des sauvegardes quotidiennes d'objets d'identité à 30 jours (contre 7 jours en édition Standard). Le consultant doit vérifier les habilitations de l'administrateur de sauvegarde Entra (Entra Backup Administrator), évaluer les objets éligibles et intégrer ce verrou de sécurité dans les plans de reprise d'activité d'annuaire.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+          "title": "Microsoft Entra releases and announcements",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Intune : Prise en charge des applications déclaratives Apple DDM en libre-service dans le Portail d'entreprise",
+      "tag": "Intune",
+      "summary": "L'application Portail d'entreprise pour iOS/iPadOS prend désormais en charge les applications gérées via la gestion déclarative des terminaux Apple (DDM) et configurées avec une assignation de type « Disponible », qu'il s'agisse d'applications d'entreprise internes (LOB) ou issues du programme d'achat en volume (VPP). Les utilisateurs finaux peuvent ainsi installer ces applications à la demande depuis l'onglet Applications de leur iPhone ou iPad géré. Pour le consultant Modern Workplace, il est indispensable de vérifier que l'application Portail d'entreprise iOS/iPadOS elle-même est bien déployée sous forme d'application déclarative (DDM), condition technique stricte pour afficher ce catalogue.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/intune/whats-new/",
+          "title": "What's new in Microsoft Intune",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/manage-vpp-apple",
+          "title": "Manage Apple volume-purchased apps in Microsoft Intune",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Defender for Endpoint : Analyse de la mémoire Linux (GA) et protection anti-altération en mode audit par défaut",
+      "tag": "Defender for Endpoint",
+      "summary": "Microsoft Defender for Endpoint officialise la disponibilité générale (GA) de la fonctionnalité « Memory Scan » pour Linux, permettant d'inspecter la mémoire vive des processus à la recherche de menaces et comportements malveillants résidents en mémoire sans persistance sur disque. En parallèle, Microsoft enclenche le déploiement par défaut de la protection contre les falsifications (Tamper Protection) en mode audit sur l'ensemble des parcs. L'administrateur doit tester l'impact CPU de l'analyse mémoire sur ses serveurs Linux critiques et analyser les événements de falsification remontés dans les journaux d'audit avant d'envisager le basculement définitif vers le mode de blocage actif.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
+          "title": "New features in Microsoft Defender for Endpoint",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-linux",
+          "title": "Microsoft Defender for Endpoint on Linux",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        }
+      ]
+    }
+  ]
+}

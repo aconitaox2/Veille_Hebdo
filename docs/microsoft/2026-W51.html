@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Nouveautés Microsoft – 2026-W51 · Veille cyber &amp; Microsoft 365</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Veille cyber &amp; Microsoft 365</a>
+    <nav>
+      <a href="../index.html" >Accueil</a>
+      <a href="../microsoft/index.html" class="on">Nouveautés Microsoft</a><a href="../menaces/index.html" >Attaques et menaces</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumb"><a href="index.html">Nouveautés Microsoft</a> / Semaine 51</p>
+<h1>Nouveautés Microsoft <span class="muted">· semaine 51</span></h1>
+
+<article class="item">
+  <span class="tag">Entra ID</span>
+  <h3>Microsoft Entra ID : Disponibilité générale du hub « Nouveautés dans Microsoft Entra »</h3>
+  <p>Microsoft a officialisé la disponibilité générale du panneau centralisé « Nouveautés dans Microsoft Entra » directement accessible au sommet de la barre de navigation du centre d&#39;administration. Ce tableau de bord regroupe les annonces de modifications, les dépréciations programmées, les stratégies gérées par Microsoft ainsi que la feuille de route produit. Pour le consultant, cet outil simplifie la gouvernance opérationnelle et évite les ruptures de service lors de dépréciations d&#39;API ou de modules. Il convient de l&#39;intégrer aux revues mensuelles de maintenance et de vérifier les alertes d&#39;action requise applicables au locataire.</p>
+  
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://techcommunity.microsoft.com/blog/microsoft-entra-blog/%E2%80%9Cwhat%E2%80%99s-new%E2%80%9D-in-microsoft-entra-is-generally-available/4352585" target="_blank" rel="noopener noreferrer nofollow">“What&#39;s New” in Microsoft Entra is Generally Available</a><span class="dom">techcommunity.microsoft.com</span></li><li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/entra/fundamentals/whats-new" target="_blank" rel="noopener noreferrer nofollow">Microsoft Entra releases and announcements</a><span class="dom">learn.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Entra ID</span>
+  <h3>Microsoft Entra ID : Fédération d&#39;identités gérées pour l&#39;accès aux ressources inter-locataires sans secret (Preview)</h3>
+  <p>Microsoft a lancé en préversion publique la prise en charge des identités managées assignées par l&#39;utilisateur (UMI) comme informations d&#39;identification de fédération d&#39;identité de charge de travail (Workload Identity Federation) entre locataires Entra ID. Cette fonctionnalité permet à des applications et scripts exécutés dans un locataire d&#39;accéder aux API et ressources Azure d&#39;un autre locataire sans stocker ni faire tourner de secrets clients ou certificats. Pour le consultant en architecture cloud et infogérance, cela sécurise considérablement les flux inter-organisations ou multi-tenants. Il convient de tester le remplacement des secrets d&#39;enregistrement d&#39;application par ces liaisons fédérées UMI sur les scénarios d&#39;automatisation.</p>
+  
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation" target="_blank" rel="noopener noreferrer nofollow">Workload identity federation overview</a><span class="dom">learn.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Intune</span>
+  <h3>Microsoft Intune : Sortie de service 2412, retrait des modèles d&#39;administration classiques et gestion de Tamper Protection</h3>
+  <p>La mise à jour de service 2412 d&#39;Intune déploie plusieurs évolutions majeures : l&#39;interdiction de créer de nouveaux profils basés sur les modèles d&#39;administration classiques au profit exclusif du Catalogue de paramètres, la gestion du paramètre CSP Tamper Protection pour Defender for Endpoint sur les appareils non enrôlés au MDM (via Security Settings Management), et le support d&#39;Ubuntu 24.04 LTS. Pour le consultant, cela exige de réviser les modèles de configuration Windows en standardisant sur le Settings Catalog et de valider l&#39;application de la protection anti-altération sur les serveurs et postes tiers administrés uniquement via MDE.</p>
+  
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://techcommunity.microsoft.com/blog/microsoftintuneblog/what%E2%80%99s-new-in-microsoft-intune-december-2024/4358456" target="_blank" rel="noopener noreferrer nofollow">What&#39;s new in Microsoft Intune: December 2024</a><span class="dom">techcommunity.microsoft.com</span></li><li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/intune/whats-new/" target="_blank" rel="noopener noreferrer nofollow">What&#39;s new in Microsoft Intune - Service release 2412</a><span class="dom">learn.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Defender for Identity</span>
+  <h3>Microsoft Defender for Identity : Nouvelle recommandation de posture contre l&#39;élévation de privilèges AD CS (ESC15 / CVE-2024-49019)</h3>
+  <p>Microsoft Defender for Identity intègre dans Microsoft Secure Score une nouvelle évaluation de posture de sécurité dédiée aux services de certificats Active Directory (AD CS) : « Prevent Certificate Enrollment with arbitrary Application Policies (ESC15) ». Cette recommandation cible directement la faille CVE-2024-49019 et identifie les modèles de certificats (notamment de schéma v1) qui permettent à des utilisateurs non privilégiés de spécifier des stratégies d&#39;application arbitraires lors de l&#39;enrôlement. Le consultant doit analyser le score de sécurité d&#39;identité, s&#39;assurer du déploiement des correctifs de novembre sur les autorités de certification et durcir ou dupliquer/retirer les modèles vulnérables identifiés.</p>
+  
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-49019" target="_blank" rel="noopener noreferrer nofollow">Active Directory Certificate Services Elevation of Privilege Vulnerability (CVE-2024-49019)</a><span class="dom">msrc.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Purview</span>
+  <h3>Microsoft Purview : Retrait effectif du portail classique de conformité au profit de l&#39;expérience unifiée</h3>
+  <p>Microsoft a finalisé la mise hors service du portail classique de conformité (compliance.microsoft.com) au profit exclusif de la nouvelle interface unifiée du portail Microsoft Purview (purview.microsoft.com). Cette transition s&#39;accompagne d&#39;un modèle RBAC unifié et d&#39;une refonte de la navigation pour les stratégies DLP, la gouvernance des données et les journaux d&#39;audit. Pour le consultant, l&#39;impact concerne les procédures opérationnelles, les favoris et la délégation de droits : il est impératif de vérifier que les administrateurs et analystes conformité accèdent correctement à l&#39;ensemble des modules sous le nouveau portail et que les attributions de rôles héritées fonctionnent sans restriction.</p>
+  
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/purview/purview-portal" target="_blank" rel="noopener noreferrer nofollow">Learn about the Microsoft Purview portal</a><span class="dom">learn.microsoft.com</span></li><li><span class="stype">officielle</span><a href="https://login.microsoftonline.com/common/oauth2/v2.0/authorize?client_id=09213cdc-9f30-4e82-aa6f-9b6e8d82dab3&amp;redirect_uri=https%3A%2F%2Ftechcommunity.microsoft.com%2Ft5%2Fs%2Fauth%2Foauth2callback%2Fproviderid%2Fdefault&amp;response_type=code&amp;state=JCLNw4b-UAgx6X0J2ROvF4on5WHde28WA11ykFvV2q6sFf99BnfYewhLIpvHdYXo3SF2OG_FSUsJkiGgLNHJojUazhrcJNGvWESeb6lsMsHCMQ1NLB0h-rj7OpmK41nYd4X05cBi9pSx5tDIqtaWh0oDCily69OVuvWqqVeqgLytSdyLPXZiH7q73rdJXqMK9bXbsI2a-AomDYTxtE19ftZv7t_NSF3h4Ve1xaqHpjjGJMhIqscCDp_wKAbnk8S9Xk9WHKeYDi22_UaZgi32POeBYlhgzrNNgQu-mSsx9VQ&amp;scope=User.Read+openid+email+profile+offline_access&amp;referer=https%3A%2F%2Ftechcommunity.microsoft.com%2Fblog%2Fmicrosoftsecurityandcompliance%2Fnew-microsoft-purview-features-help-protect-and-govern-your-data-in-the-era-of-a%2F4312019" target="_blank" rel="noopener noreferrer nofollow">New Microsoft Purview features help protect and govern your data in the era of AI</a><span class="dom">login.microsoftonline.com</span></li>
+  </ul>
+</article>
+</main>
+<footer class="wrap foot">Récaps générés par IA à partir des sources citées. Mise à jour chaque dimanche.</footer>
+
+</body>
+</html>

@@ -633,5 +633,75 @@
     "section": "outils",
     "week": "2026-W49",
     "title": "csprecon : scanner de découverte de surface d'attaque et de domaines via les politiques CSP"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W51",
+    "title": "Microsoft Entra ID : Disponibilité générale du hub « Nouveautés dans Microsoft Entra »"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W51",
+    "title": "Microsoft Entra ID : Fédération d'identités gérées pour l'accès aux ressources inter-locataires sans secret (Preview)"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W51",
+    "title": "Microsoft Intune : Sortie de service 2412, retrait des modèles d'administration classiques et gestion de Tamper Protection"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W51",
+    "title": "Microsoft Defender for Identity : Nouvelle recommandation de posture contre l'élévation de privilèges AD CS (ESC15 / CVE-2024-49019)"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W51",
+    "title": "Microsoft Purview : Retrait effectif du portail classique de conformité au profit de l'expérience unifiée"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W51",
+    "title": "Vulnérabilité critique CVE-2026-145705 (« IIS2Bleed ») : fuite de mémoire HTTP.sys ajoutée au catalogue CISA KEV"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W51",
+    "title": "Exploitation active du Zero-Day Exchange OWA (CVE-2026-145693) : parade d'urgence requise en l'absence de correctif"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W51",
+    "title": "Technique « Syncjacking » (CVE-2026-20961) : escalade de privilèges de l'AD local vers un rôle administrateur Entra ID"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W51",
+    "title": "Alerte CISA mise à jour et propagation d'un ver rançongiciel exploitant NemesIIS (CVE-2026-142748)"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W51",
+    "title": "CA Policy Analyzer : audit automatisé et détection des angles morts d'accès conditionnel Entra ID"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W51",
+    "title": "Entra ID GSA Companion v0.5.0 : extension de navigation pour la catégorisation d'URL dans Global Secure Access"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W51",
+    "title": "terraform-msgraph-xdr-workbooks : déploiement as-code de classeurs Microsoft Defender XDR via Graph"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W51",
+    "title": "EWS-SMTPAUTH-Readiness : script d'audit des dépendances SMTP AUTH Basic et EWS dans Exchange Online"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W51",
+    "title": "GitHub Copilot CLI v1.0.129 : intégration MCP et durcissement des environnements d'exécution"
   }
 ]

@@ -1,5 +1,45 @@
 [
   {
+    "t": "Microsoft Entra ID : Disponibilité générale du hub « Nouveautés dans Microsoft Entra »",
+    "s": "Microsoft a officialisé la disponibilité générale du panneau centralisé « Nouveautés dans Microsoft Entra » directement accessible au sommet de la barre de navigation du centre d'administration. Ce tableau de bord regroupe les annonces de modifications, les dépréciations programmées, les stratégies ",
+    "g": "Entra ID",
+    "w": "2026-W51",
+    "u": "microsoft/2026-W51.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft Entra ID : Fédération d'identités gérées pour l'accès aux ressources inter-locataires sans secret (Preview)",
+    "s": "Microsoft a lancé en préversion publique la prise en charge des identités managées assignées par l'utilisateur (UMI) comme informations d'identification de fédération d'identité de charge de travail (Workload Identity Federation) entre locataires Entra ID. Cette fonctionnalité permet à des applicati",
+    "g": "Entra ID",
+    "w": "2026-W51",
+    "u": "microsoft/2026-W51.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft Intune : Sortie de service 2412, retrait des modèles d'administration classiques et gestion de Tamper Protection",
+    "s": "La mise à jour de service 2412 d'Intune déploie plusieurs évolutions majeures : l'interdiction de créer de nouveaux profils basés sur les modèles d'administration classiques au profit exclusif du Catalogue de paramètres, la gestion du paramètre CSP Tamper Protection pour Defender for Endpoint sur le",
+    "g": "Intune",
+    "w": "2026-W51",
+    "u": "microsoft/2026-W51.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft Defender for Identity : Nouvelle recommandation de posture contre l'élévation de privilèges AD CS (ESC15 / CVE-2024-49019)",
+    "s": "Microsoft Defender for Identity intègre dans Microsoft Secure Score une nouvelle évaluation de posture de sécurité dédiée aux services de certificats Active Directory (AD CS) : « Prevent Certificate Enrollment with arbitrary Application Policies (ESC15) ». Cette recommandation cible directement la f",
+    "g": "Defender for Identity",
+    "w": "2026-W51",
+    "u": "microsoft/2026-W51.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft Purview : Retrait effectif du portail classique de conformité au profit de l'expérience unifiée",
+    "s": "Microsoft a finalisé la mise hors service du portail classique de conformité (compliance.microsoft.com) au profit exclusif de la nouvelle interface unifiée du portail Microsoft Purview (purview.microsoft.com). Cette transition s'accompagne d'un modèle RBAC unifié et d'une refonte de la navigation po",
+    "g": "Purview",
+    "w": "2026-W51",
+    "u": "microsoft/2026-W51.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
     "t": "Microsoft Entra ID : Protection contre la suppression définitive (« Hard Deletion Protection ») et sauvegarde Premium (Preview)",
     "s": "Microsoft lance en préversion publique la « Hard Deletion Protection », un mécanisme empêchant la suppression définitive immédiate des objets critiques (tels que les identités d'agents) durant 7 jours après une suppression réversible (soft delete), facilitant ainsi leur restauration en cas de compro",
     "g": "Entra ID",
@@ -334,6 +374,38 @@
     "w": "2026-W40",
     "u": "microsoft/2026-W40.html",
     "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Vulnérabilité critique CVE-2026-145705 (« IIS2Bleed ») : fuite de mémoire HTTP.sys ajoutée au catalogue CISA KEV",
+    "s": "La CISA a ajouté d'urgence le 16 décembre 2026 la vulnérabilité CVE-2026-145705 (baptisée « IIS2Bleed ») à son catalogue des vulnérabilités activement exploitées (KEV). Présente au niveau du pilote de noyau Windows HTTP.sys (affectant Windows 10, 11 et Windows Server), cette lecture hors limites per",
+    "g": "Defender for Endpoint",
+    "w": "2026-W51",
+    "u": "menaces/2026-W51.html",
+    "sec": "Attaques et menaces"
+  },
+  {
+    "t": "Exploitation active du Zero-Day Exchange OWA (CVE-2026-145693) : parade d'urgence requise en l'absence de correctif",
+    "s": "Microsoft, la CISA et les CERT européens ont sonné l'alerte sur l'exploitation active d'une vulnérabilité Zero-Day critique (CVE-2026-145693, CVSS 9.3) affectant l'interface Outlook on the Web (OWA) des serveurs Exchange on-premises. Cette vulnérabilité de Cross-Site Scripting (XSS) stocké permet à ",
+    "g": "Exchange Online",
+    "w": "2026-W51",
+    "u": "menaces/2026-W51.html",
+    "sec": "Attaques et menaces"
+  },
+  {
+    "t": "Technique « Syncjacking » (CVE-2026-20961) : escalade de privilèges de l'AD local vers un rôle administrateur Entra ID",
+    "s": "Microsoft a officiellement documenté et durci le comportement de synchronisation sous la CVE-2026-20961 (CVSS 7.2) pour contrer la technique dite de « Syncjacking » dans Microsoft Entra Connect Sync. Un attaquant disposant de privilèges d'écriture sur des comptes Active Directory locaux non synchron",
+    "g": "Entra ID",
+    "w": "2026-W51",
+    "u": "menaces/2026-W51.html",
+    "sec": "Attaques et menaces"
+  },
+  {
+    "t": "Alerte CISA mise à jour et propagation d'un ver rançongiciel exploitant NemesIIS (CVE-2026-142748)",
+    "s": "La CISA a mis à jour le 14 décembre 2026 son alerte sur la vulnérabilité NemesIIS (CVE-2026-142748, CVSS 9.8), une injection de code pré-authentifiée dans ASP.NET sur .NET Framework sous IIS. Plusieurs acteurs de la cybersécurité (Huntress, Unit 42) confirment l'intensification des attaques au cours",
+    "g": "Defender for Endpoint",
+    "w": "2026-W51",
+    "u": "menaces/2026-W51.html",
+    "sec": "Attaques et menaces"
   },
   {
     "t": "Attaques 0-clic « ReLeak » dans Microsoft 365 Copilot : exfiltration discrète de données d'entreprise par injection de prompt",

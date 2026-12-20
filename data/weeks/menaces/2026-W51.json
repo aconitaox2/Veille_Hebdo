@@ -1,0 +1,74 @@
+{
+  "week": "2026-W51",
+  "date": "2026-12-20",
+  "items": [
+    {
+      "title": "Vulnérabilité critique CVE-2026-145705 (« IIS2Bleed ») : fuite de mémoire HTTP.sys ajoutée au catalogue CISA KEV",
+      "tag": "Defender for Endpoint",
+      "summary": "La CISA a ajouté d'urgence le 16 décembre 2026 la vulnérabilité CVE-2026-145705 (baptisée « IIS2Bleed ») à son catalogue des vulnérabilités activement exploitées (KEV). Présente au niveau du pilote de noyau Windows HTTP.sys (affectant Windows 10, 11 et Windows Server), cette lecture hors limites permet à un attaquant distant non authentifié de provoquer la fuite de mémoire du noyau via des requêtes HTTP/2 ou HTTP/3 fragmentées. Sur les serveurs IIS (utilisés notamment pour les briques web et hybrides Microsoft), ce défaut permet d'exfiltrer le fichier web.config et les clés ASP.NET machineKey, permettant ensuite la falsification de ViewState pour exécuter du code à distance (RCE).",
+      "note": "Appliquer immédiatement les correctifs de sécurité cumulatifs Windows de décembre 2026 sur tous les serveurs IIS exposés, ou désactiver HTTP/2 et HTTP/3 sur HTTP.sys si le déploiement du correctif est différé. Dans Defender for Endpoint, surveiller les anomalies de processus web et les requêtes réseau inhabituelles sur les ports HTTP exposés.",
+      "sources": [
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "title": "Known Exploited Vulnerabilities Catalog - CISA",
+          "type": "officielle",
+          "domain": "cisa.gov"
+        },
+        {
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
+          "title": "Windows HTTP.sys Information Disclosure Vulnerability - MSRC",
+          "type": "officielle",
+          "domain": "msrc.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Exploitation active du Zero-Day Exchange OWA (CVE-2026-145693) : parade d'urgence requise en l'absence de correctif",
+      "tag": "Exchange Online",
+      "summary": "Microsoft, la CISA et les CERT européens ont sonné l'alerte sur l'exploitation active d'une vulnérabilité Zero-Day critique (CVE-2026-145693, CVSS 9.3) affectant l'interface Outlook on the Web (OWA) des serveurs Exchange on-premises. Cette vulnérabilité de Cross-Site Scripting (XSS) stocké permet à un expéditeur externe non authentifié d'injecter du code JavaScript malveillant via un courriel piégé, qui s'exécute dès l'ouverture du message par l'utilisateur pour lire ou envoyer des messages en son nom. Le Patch Tuesday de décembre ne comportant aucun correctif définitif pour ce composant, Microsoft a réactivé sa règle d'atténuation d'urgence IIS URL Rewrite.",
+      "note": "Vérifier que le service Exchange Emergency Mitigation (EEMS) a automatiquement appliqué l'atténuation sur les serveurs Exchange locaux, ou l'appliquer manuellement via le script EOMT (.\\EOMT.ps1 -CVE \"CVE-2026-42897\"). Pour les organisations en environnement hybride, accélérer la migration définitive des boîtes aux lettres vers Exchange Online qui n'est pas vulnérable.",
+      "sources": [
+        {
+          "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+          "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693 - Microsoft Community Hub",
+          "type": "officielle",
+          "domain": "techcommunity.microsoft.com"
+        },
+        {
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
+          "title": "Microsoft Exchange Server Spoofing Vulnerability - MSRC",
+          "type": "officielle",
+          "domain": "msrc.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Technique « Syncjacking » (CVE-2026-20961) : escalade de privilèges de l'AD local vers un rôle administrateur Entra ID",
+      "tag": "Entra ID",
+      "summary": "Microsoft a officiellement documenté et durci le comportement de synchronisation sous la CVE-2026-20961 (CVSS 7.2) pour contrer la technique dite de « Syncjacking » dans Microsoft Entra Connect Sync. Un attaquant disposant de privilèges d'écriture sur des comptes Active Directory locaux non synchronisés pouvait altérer l'attribut d'ancrage fort (sourceAnchor/mS-DS-ConsistencyGuid) pour correspondre au ImmutableId d'un compte administrateur privilégié cloud-only dans Entra ID. Lors de la synchronisation, le mécanisme d'association forte écrasait l'identité cloud et en cédait le contrôle au compte local compromis.",
+      "note": "Mettre à jour Microsoft Entra Connect Sync vers la dernière version pour activer le blocage systématique de l'association forte vers des comptes titulaires de rôles administratifs Entra ID. Surveiller l'apparition d'erreurs InvalidHardMatch dans la console de synchronisation et s'assurer qu'aucun compte d'administration cloud Microsoft 365 ne dépend d'un objet synchronisé depuis l'Active Directory local.",
+      "sources": [
+        {
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20961",
+          "title": "Microsoft Entra Connect Elevation of Privilege Vulnerability - MSRC",
+          "type": "officielle",
+          "domain": "msrc.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Alerte CISA mise à jour et propagation d'un ver rançongiciel exploitant NemesIIS (CVE-2026-142748)",
+      "tag": "Defender for Endpoint",
+      "summary": "La CISA a mis à jour le 14 décembre 2026 son alerte sur la vulnérabilité NemesIIS (CVE-2026-142748, CVSS 9.8), une injection de code pré-authentifiée dans ASP.NET sur .NET Framework sous IIS. Plusieurs acteurs de la cybersécurité (Huntress, Unit 42) confirment l'intensification des attaques au cours de la semaine : après une phase de balayage initial, un ver automatisé exploite la faille pour propager des webshells et déployer le rançongiciel « Sorry ». Les serveurs d'applications et les points de terminaison hybrides Windows connectés à des environnements Microsoft 365 sont activement ciblés comme passerelle d'accès initial.",
+      "note": "Déployer sans délai les correctifs .NET Framework de décembre 2026 et renouveler les machineKeys d'IIS en cas de compromission suspectée. Détecter l'activité post-exploitation sous Microsoft Defender for Endpoint avec la requête KQL suivante : DeviceProcessEvents | where InitiatingProcessFileName =~ \"w3wp.exe\" and FileName in~ (\"cmd.exe\", \"powershell.exe\", \"whoami.exe\", \"net.exe\").",
+      "sources": [
+        {
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/14/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+          "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching - CISA",
+          "type": "officielle",
+          "domain": "cisa.gov"
+        }
+      ]
+    }
+  ]
+}

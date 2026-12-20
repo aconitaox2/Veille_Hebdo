@@ -1,0 +1,100 @@
+{
+  "week": "2026-W51",
+  "date": "2026-12-20",
+  "items": [
+    {
+      "title": "CA Policy Analyzer : audit automatisé et détection des angles morts d'accès conditionnel Entra ID",
+      "tag": "Défensif / blue team",
+      "summary": "Développé et maintenu par Jon Hope (MVP Microsoft en sécurité des identités), ce projet open source en TypeScript exécutable côté client a bénéficié d'une mise à jour d'alignement mi-décembre 2026. L'outil s'exécute directement dans le navigateur en lecture seule via l'API Microsoft Graph afin d'évaluer plus de 50 règles de conformité, d'interactions complexes et de contournements connus (partage de jetons FOCI, exclusions de comptes break-glass, logique d'évaluation « Swiss Cheese »). Cette version intègre les dernières directives Microsoft de décembre 2026 relatives aux passkeys, à l'onboarding vérifié, à Global Secure Access (GSA) et aux limites d'application du Token Protection, tout en s'alignant sur le benchmark CIS M365 Foundations v6.",
+      "note": "L'outil n'opère qu'en lecture seule via des permissions déléguées (Policy.Read.All, Directory.Read.All) sans transfert de données vers un serveur tiers. Les requêtes générées sont directement auditables dans les journaux d'audit Entra ID et les SignInLogs d'application.",
+      "sources": [
+        {
+          "url": "https://github.com/Jhope188/ca-policy-analyzer",
+          "title": "Dépôt GitHub de CA Policy Analyzer",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "title": "Entra ID GSA Companion v0.5.0 : extension de navigation pour la catégorisation d'URL dans Global Secure Access",
+      "tag": "Logiciel PC",
+      "summary": "Créée par Sreejith Reghunathan Pillai (Microsoft MVP), cette extension communautaire open source pour navigateurs Chromium (Microsoft Edge et Google Chrome) a été publiée en version v0.5.0 mi-décembre 2026. Elle résout une friction opérationnelle courante en permettant aux administrateurs réseau et sécurité de consulter la catégorie et le groupe de catégories web attribués à un domaine directement depuis le portail d'administration Microsoft Entra lors du paramétrage des règles de filtrage de contenu web (Entra Internet Access / GSA). L'extension fonctionne 100 % côté client sans backend externe et utilise l'enregistrement d'application du tenant avec des autorisations déléguées pour interroger Microsoft Graph.",
+      "note": "L'outil s'appuie sur une application inscrite dans le tenant avec permissions déléguées Graph. Les administrateurs doivent s'assurer que le consentement reste strictement restreint aux comptes autorisés afin d'éviter l'enregistrement non contrôlé d'extensions tierces au sein du tenant.",
+      "sources": [
+        {
+          "url": "https://github.com/Sreejithsilverstar/Entra-ID-GSA-Companion",
+          "title": "Dépôt GitHub Sreejithsilverstar/Entra-ID-GSA-Companion",
+          "type": "repo",
+          "domain": "github.com"
+        },
+        {
+          "url": "https://github.com/Sreejithsilverstar/Entra-ID-GSA-Companion/blob/main/TEST_REPORT.md",
+          "title": "Rapport de validation et tests de la version v0.5.0",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "title": "terraform-msgraph-xdr-workbooks : déploiement as-code de classeurs Microsoft Defender XDR via Graph",
+      "tag": "Défensif / blue team",
+      "summary": "Publié le 14 décembre 2026 par l'organisation libre-devops (reconnue pour ses modules d'automatisation cloud et infrastructure), ce module Terraform permet de gérer sous forme d'infrastructure-as-code le cycle de vie complet (création, mise à jour, suppression) des classeurs de sécurité (Security Workbooks) de Microsoft Defender XDR. S'appuyant sur l'API Microsoft Graph, il a été validé par rapport au schéma de requêtes de l'Advanced Hunting du 14 décembre 2026. Ce module offre aux équipes SOC la capacité d'automatiser et de versionner leurs tableaux de bord d'investigation et de hunting au format JSON sans devoir les éditer manuellement dans l'interface web de Defender.",
+      "note": "L'automatisation implique un principal de service doté de privilèges d'écriture Graph sur les objets de classeurs de sécurité. Le monitoring de son utilisation doit être assuré via les journaux de connexion des principaux de service (ServicePrincipalSignInLogs) et les journaux d'audit Entra ID.",
+      "sources": [
+        {
+          "url": "https://github.com/libre-devops/terraform-msgraph-xdr-workbooks",
+          "title": "Dépôt GitHub libre-devops/terraform-msgraph-xdr-workbooks",
+          "type": "repo",
+          "domain": "github.com"
+        },
+        {
+          "url": "https://github.com/libre-devops/terraform-msgraph-xdr-workbooks/blob/main/README.md",
+          "title": "Documentation et spécifications du module terraform-msgraph-xdr-workbooks",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "title": "EWS-SMTPAUTH-Readiness : script d'audit des dépendances SMTP AUTH Basic et EWS dans Exchange Online",
+      "tag": "Défensif / blue team",
+      "summary": "Développé par Mohamed Zeghlache et actualisé à la mi-décembre 2026, ce script open source en PowerShell permet aux administrateurs de préparer la désactivation par défaut de l'authentification basique SMTP AUTH fin 2026 ainsi que la fin de vie programmée d'Exchange Web Services (EWS). L'utilitaire analyse en lecture seule les comptes du tenant, les permissions applicatives et les rapports SMTP Client Submission afin d'inventorier avec précision les copieurs, scanners, alarmes et scripts hérités utilisant encore des identifiants statiques. Il fournit une synthèse des éléments à migrer vers OAuth ou vers l'API Microsoft Graph avant blocage du flux.",
+      "note": "Le script opère en mode strictement informatif à l'aide des modules officiels ExchangeOnlineManagement et Microsoft.Graph.Authentication. Les requêtes d'audit génèrent des événements de consultation d'annuaire standards visibles dans les journaux d'audit et les SignInLogs d'Entra ID.",
+      "sources": [
+        {
+          "url": "https://github.com/Mohamed-Zeghlache/EWS-SMTPAUTH-Readiness",
+          "title": "Dépôt GitHub Mohamed-Zeghlache/EWS-SMTPAUTH-Readiness",
+          "type": "repo",
+          "domain": "github.com"
+        },
+        {
+          "url": "https://github.com/Mohamed-Zeghlache/EWS-SMTPAUTH-Readiness/blob/main/README.md",
+          "title": "Guide de diagnostic et remédiation EWS-SMTPAUTH-Readiness",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "title": "GitHub Copilot CLI v1.0.129 : intégration MCP et durcissement des environnements d'exécution",
+      "tag": "Logiciel PC",
+      "summary": "L'équipe de GitHub a publié le 16 décembre 2026 la version v1.0.129 de son utilitaire en ligne de commande Copilot CLI. Cet outil d'assistance au terminal gagne le support officiel du Model Context Protocol (MCP via `.copilot/mcp-config.json`) et la gestion des compétences locales par projet au sein des espaces de travail approuvés. La mise à jour résout également des erreurs d'accès refusé observées lors du lancement de processus PowerShell ou Git dans des environnements isolés Windows AppContainer, optimise la gestion des permissions de session et consolide la récupération de jetons lors des renouvellements SSO.",
+      "note": "L'outil déclenchant des sous-processus locaux (PowerShell, git, compilateurs), les équipes SOC peuvent surveiller via leur EDR (ex. Defender for Endpoint) les commandes engendrées par le binaire CLI ainsi que les connexions réseau sortantes vers les serveurs MCP locaux et les points de terminaison d'API LLM.",
+      "sources": [
+        {
+          "url": "https://github.com/github/gh-copilot",
+          "title": "Dépôt officiel GitHub Copilot CLI",
+          "type": "repo",
+          "domain": "github.com"
+        },
+        {
+          "url": "https://blog.github.com/",
+          "title": "GitHub Blog - Annonces et mises à jour de plateforme",
+          "type": "officielle",
+          "domain": "blog.github.com"
+        }
+      ]
+    }
+  ]
+}

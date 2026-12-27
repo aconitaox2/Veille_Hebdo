@@ -1,0 +1,94 @@
+{
+  "week": "2026-W52",
+  "date": "2026-12-27",
+  "items": [
+    {
+      "title": "Exchange Online : Déploiement de la nouvelle console de suivi des messages (Message Trace)",
+      "tag": "Exchange Online",
+      "summary": "Microsoft déploie en préversion publique la nouvelle interface de suivi des messages (Message Trace) dans le Centre d'administration Exchange (EAC), activée par défaut. Elle étend la recherche quasi temps réel jusqu'à 90 jours (par fenêtres de 10 jours), affine les statuts de remise (quarantaine, filtré comme spam) et intègre des filtres avancés sur l'objet. Une nouvelle commande PowerShell, Get-MessageTraceV2, est également introduite avec le module Exchange Online PowerShell V3 (v3.7.0+). Le consultant doit tester cette nouvelle interface lors de ses diagnostics de flux et mettre à niveau ses scripts d'investigation de messagerie.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://techcommunity.microsoft.com/blog/exchange/announcing-public-preview-of-the-new-message-trace-in-exchange-online/4356561",
+          "title": "Announcing Public Preview of the New Message Trace in Exchange Online",
+          "type": "officielle",
+          "domain": "techcommunity.microsoft.com"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/exchange/monitoring/trace-an-email-message/message-trace-modern-eac",
+          "title": "Message trace in the new Exchange admin center in Exchange Online",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Entra ID : Disponibilité générale des passes d'accès temporaires (TAP) pour les invités internes",
+      "tag": "Entra ID",
+      "summary": "Microsoft Entra ID permet désormais d'émettre des passes d'accès temporaires (Temporary Access Pass - TAP) pour les utilisateurs invités internes dont les identifiants sont hébergés et gérés dans le locataire de ressource. L'émission est accessible via le centre d'administration Entra ID ou par Microsoft Graph. Cela permet un enrôlement sans mot de passe et l'enregistrement de facteurs d'authentification résistants au phishing (passkeys, FIDO2) pour ces comptes spécifiques. Le consultant doit auditer les stratégies d'authentification par méthode et adapter les processus d'onboarding sécurisé des partenaires ou prestataires internes.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new-archive",
+          "title": "Archive for Microsoft Entra releases and announcements",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Entra ID Governance : Révocation directe des packages d'accès par les approbateurs dans MyAccess",
+      "tag": "Entra ID",
+      "summary": "Dans la gestion des droits d'accès (Entitlement Management), les approbateurs peuvent désormais révoquer leur propre décision d'attribution directement depuis le portail MyAccess. Cette capacité supprime la nécessité de solliciter un administrateur global ou d'attendre la prochaine campagne de révision d'accès lorsqu'une approbation a été accordée par erreur ou n'est plus justifiée. Le paramètre doit être activé par les administrateurs dans la page de configuration d'Identity Governance. Le consultant doit tester cette délégation dans les catalogues sensibles et sensibiliser les valideurs métier à ce nouveau levier de gouvernance.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new-archive",
+          "title": "Archive for Microsoft Entra releases and announcements",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-request-approve",
+          "title": "Approve or deny access requests in Microsoft Entra entitlement management",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Defender for Endpoint : Disponibilité générale de l'onboarding simplifié (« Low-Touch ») sur Android",
+      "tag": "Defender for Endpoint",
+      "summary": "Microsoft généralise le processus d'enrôlement à faible interaction (« Low-Touch Onboarding ») pour Defender for Endpoint sur les appareils mobiles Android gérés via Microsoft Intune. En s'appuyant sur les profils VPN Always-On et les stratégies de configuration d'applications, cette fonctionnalité déclenche la connexion silencieuse (silent sign-on) et pré-accorde les permissions requises, réduisant drastiquement les étapes manuelles imposées à l'utilisateur. Le consultant doit revoir les profils de configuration d'applications Android dans Intune afin de fluidifier les déploiements de sécurité mobile tout en maintenant la conformité des terminaux.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/defender-endpoint/android-configure",
+          "title": "Configure Microsoft Defender for Endpoint on Android features",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Entra ID : Enrichissement des journaux d'audit pour les modifications de stratégie SSPR",
+      "tag": "Entra ID",
+      "summary": "Microsoft fait évoluer les journaux d'audit d'Entra ID relatifs aux modifications de la stratégie de réinitialisation de mot de passe en libre-service (SSPR). Toute altération de la configuration (activation, désactivation, méthodes d'authentification autorisées, notifications, personnalisations) consigne désormais précisément les anciennes et nouvelles valeurs dans l'onglet « Modified Properties » de l'événement. Pour le consultant, cette traçabilité accrue facilite la détection de dérives de configuration ou d'actions malveillantes sur ce composant d'authentification critique ; il convient de valider la remontée de ces événements vers Microsoft Sentinel ou le SIEM.",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new-archive",
+          "title": "Archive for Microsoft Entra releases and announcements",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        },
+        {
+          "url": "https://support.microsoft.com/en-us/accounts-billing/work-school/reset-your-microsoft-work-or-school-account-password-using-security-info",
+          "title": "Plan a Microsoft Entra self-service password reset deployment",
+          "type": "officielle",
+          "domain": "support.microsoft.com"
+        }
+      ]
+    }
+  ]
+}

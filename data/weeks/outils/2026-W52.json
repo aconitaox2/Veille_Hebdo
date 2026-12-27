@@ -1,0 +1,80 @@
+{
+  "week": "2026-W52",
+  "date": "2026-12-27",
+  "items": [
+    {
+      "title": "Microsoft365DSC : correctifs sur l'export des stratégies d'accès conditionnel et des groupes M365",
+      "tag": "Défensif / blue team",
+      "summary": "Le projet open source Microsoft365DSC, piloté par la communauté avec l'appui direct d'ingénieurs Microsoft (projet de référence fort de 7 ans d'existence et plus de 2 300 étoiles sur GitHub), a publié une mise à jour corrective le 23 décembre 2026. Cette version résout un problème bloquant lors de l'export des stratégies d'emplacements nommés Entra ID (AADNamedLocationPolicy) contenant des balises de service. Elle fiabilise également la résolution d'identités pour les groupes de distribution dynamiques Exchange Online (EXODynamicDistributionGroup), corrige la persistance des assignations de stratégies Intune, et actualise les dépendances vers Microsoft Graph Authentication (v2.42.0) et Microsoft Teams (v8.1.0).",
+      "note": "Ces correctifs éliminent les ruptures d'export et les faux positifs lors des vérifications de conformité et de détection de dérive (drift detection), garantissant que les périmètres réseau d'accès conditionnel sont fidèlement audités.",
+      "sources": [
+        {
+          "url": "https://microsoft365dsc.com/",
+          "title": "Microsoft365DSC - Your Cloud Configuration",
+          "type": "officielle",
+          "domain": "microsoft365dsc.com"
+        },
+        {
+          "url": "https://github.com/Microsoft365DSC/Microsoft365DSC",
+          "title": "GitHub - Microsoft365DSC/Microsoft365DSC: Manages, configures, extracts and monitors Microsoft 365 tenant configurations",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "title": "AI DFIR Toolkit : règles de détection et catalogue d'artefacts pour incidents impliquant des agents IA",
+      "tag": "Défensif / blue team",
+      "summary": "Maintenu par le chercheur en sécurité Raymond DePalma (intervenant au SANS DFIR Summit), le projet open source ai-dfir-toolkit centralise des ressources spécialisées pour la réponse aux incidents impliquant des assistants de code, des runtimes LLM et le protocole MCP (Model Context Protocol). Le dépôt fournit un catalogue structuré d'artefacts d'endpoints (chemins d'installation, stockage de secrets, fichiers de configuration MCP, sockets d'écoute et clés de registre) priorisés pour le triage forensique. Il propose également une suite de règles de détection au format Sigma, YARA et Suricata, alignées sur les référentiels MITRE ATLAS et OWASP Top 10 for Agentic Applications.",
+      "note": "Les signatures fournies ciblent notamment l'exposition de passerelles MCP locales et l'injection d'instructions indirectes persistantes en mémoire, permettant aux équipes SOC de repérer les détournements d'agents IA avant compromission de tokens d'accès cloud.",
+      "sources": [
+        {
+          "url": "https://github.com/depalmar/ai-dfir-toolkit",
+          "title": "GitHub - depalmar/ai-dfir-toolkit: Detection rules, an endpoint artifact catalog and an investigation guide for incidents that involve AI",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "title": "Azure Developer CLI (azd) : durcissement de sécurité de l'extension azure.ai.agents en version 1.5.0",
+      "tag": "Logiciel PC",
+      "summary": "L'équipe Microsoft Azure SDK a publié le 24 décembre 2026 la version 1.5.0 de son extension azd-ext-azure-ai-agents pour l'Azure Developer CLI (outil officiel open source sous licence MIT facilitant le déploiement as-code de charges cloud). Cette version applique une rupture de compatibilité stricte en supprimant la configuration en ligne 'egressPolicy.mode' des définitions d'agents hébergés, rendant obligatoire l'application des politiques centralisées de Responsible AI (RAI). Parallèlement, l'utilitaire de diagnostic local 'azd ai agent doctor' est mis à jour pour expurger automatiquement les identifiants et fragments d'URL des diagnostics et rejeter les points de terminaison Foundry non conformes avant toute connexion.",
+      "note": "L'imposition de politiques RAI centralisées empêche les configurations d'agents qui contournent les règles de filtrage de sortie et protège les identités managées associées contre les fuites de données vers des services tiers.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/developer/azure-developer-cli/",
+          "title": "Azure Developer CLI (azd) Documentation",
+          "type": "officielle",
+          "domain": "learn.microsoft.com"
+        },
+        {
+          "url": "https://github.com/Azure/azure-dev",
+          "title": "GitHub - Azure/azure-dev: A developer CLI for working with Azure resources",
+          "type": "repo",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "title": "GitHub Agentic Workflows (gh-aw) v1.5.2 : durcissement des files de tâches et microVMs isolées",
+      "tag": "Logiciel PC",
+      "summary": "Développé conjointement par GitHub Next et Microsoft Research, le projet gh-aw (extension officielle pour GitHub CLI permettant d'orchestrer des agents IA directement via GitHub Actions) a fait l'objet d'une mise à jour majeure avec les versions v1.5.0 et v1.5.2 finalisées fin décembre 2026. La version v1.5.2 introduit un durcissement des files de travail (work queue hardening) dont le protocole est formellement spécifié en TLA+ et TypeSpec, tout en ajoutant le support de la fédération d'identités de charge de travail avec GitHub Apps. La branche intègre également des enclaves de navigation isolées basées sur des microVMs Cloud Hypervisor pour exécuter des outils web sans exposer l'hôte.",
+      "note": "Le confinement strict au sein de microVMs et la formalisation des canaux de commande réduisent l'impact d'une attaque par détournement de contexte (prompt injection) sur les automates de développement intégrés à Microsoft 365 et GitHub.",
+      "sources": [
+        {
+          "url": "https://github.com/github/gh-aw",
+          "title": "GitHub - github/gh-aw: GitHub Agentic Workflows CLI Extension",
+          "type": "repo",
+          "domain": "github.com"
+        },
+        {
+          "url": "https://github.github.com/gh-aw/",
+          "title": "GitHub Agentic Workflows Documentation and Blog",
+          "type": "officielle",
+          "domain": "github.github.com"
+        }
+      ]
+    }
+  ]
+}

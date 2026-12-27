@@ -703,5 +703,65 @@
     "section": "outils",
     "week": "2026-W51",
     "title": "GitHub Copilot CLI v1.0.129 : intégration MCP et durcissement des environnements d'exécution"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W52",
+    "title": "Exchange Online : Déploiement de la nouvelle console de suivi des messages (Message Trace)"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W52",
+    "title": "Microsoft Entra ID : Disponibilité générale des passes d'accès temporaires (TAP) pour les invités internes"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W52",
+    "title": "Microsoft Entra ID Governance : Révocation directe des packages d'accès par les approbateurs dans MyAccess"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W52",
+    "title": "Microsoft Defender for Endpoint : Disponibilité générale de l'onboarding simplifié (« Low-Touch ») sur Android"
+  },
+  {
+    "section": "microsoft",
+    "week": "2026-W52",
+    "title": "Microsoft Entra ID : Enrichissement des journaux d'audit pour les modifications de stratégie SSPR"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W52",
+    "title": "Avis Microsoft ADV260003 : Faille de contournement de signature SMB 3.1.1 (CVE-2026-126983) sans correctif"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W52",
+    "title": "Kit de phishing AiTM « Demon Cookies » : Contournement du MFA Microsoft 365 via de fausses invitations calendrier"
+  },
+  {
+    "section": "menaces",
+    "week": "2026-W52",
+    "title": "Campagne AiTM « Hostile Harbor » : Enregistrement éclair d'un faux MFA TOTP (« NO_DEVICE ») en 18 secondes"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W52",
+    "title": "Microsoft365DSC : correctifs sur l'export des stratégies d'accès conditionnel et des groupes M365"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W52",
+    "title": "AI DFIR Toolkit : règles de détection et catalogue d'artefacts pour incidents impliquant des agents IA"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W52",
+    "title": "Azure Developer CLI (azd) : durcissement de sécurité de l'extension azure.ai.agents en version 1.5.0"
+  },
+  {
+    "section": "outils",
+    "week": "2026-W52",
+    "title": "GitHub Agentic Workflows (gh-aw) v1.5.2 : durcissement des files de tâches et microVMs isolées"
   }
 ]

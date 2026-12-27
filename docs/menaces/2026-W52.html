@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Attaques et menaces – 2026-W52 · Veille cyber &amp; Microsoft 365</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Veille cyber &amp; Microsoft 365</a>
+    <nav>
+      <a href="../index.html" >Accueil</a>
+      <a href="../microsoft/index.html" >Nouveautés Microsoft</a><a href="../menaces/index.html" class="on">Attaques et menaces</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumb"><a href="index.html">Attaques et menaces</a> / Semaine 52</p>
+<h1>Attaques et menaces <span class="muted">· semaine 52</span></h1>
+
+<article class="item">
+  <span class="tag">Defender for Endpoint</span>
+  <h3>Avis Microsoft ADV260003 : Faille de contournement de signature SMB 3.1.1 (CVE-2026-126983) sans correctif</h3>
+  <p>Le 23 décembre 2026, Microsoft a publié l&#39;avis de sécurité ADV260003 concernant une vulnérabilité de réutilisation de nonce dans l&#39;algorithme de signature SMB 3.1.1 AES-128-GMAC (CVE-2026-126983, score CVSS 7.4). Un attaquant en position d&#39;homme du milieu (AiTM) sur le réseau local peut falsifier des requêtes et réponses SMB signées afin de lire, altérer ou supprimer des fichiers avec les droits de la session victime. La faille affecte Windows 11 (23H2 et ultérieurs) ainsi que Windows Server 2022 et 2025. Aucun correctif n&#39;étant disponible pour Windows, Microsoft recommande l&#39;application immédiate de mesures d&#39;atténuation temporaires.</p>
+  <div class="note"><strong>Se protéger et détecter :</strong> En attendant le correctif, activez le chiffrement SMB obligatoire (SMB Encryption), qui prévaut sur la signature et neutralise l&#39;altération, ou retirez AES-GMAC de la liste des algorithmes de signature SMB 3.1.1 autorisés. Surveillez les flux SMB non chiffrés sur le port TCP 445 via la requête KQL Defender : DeviceNetworkEvents | where RemotePort == 445.</div>
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://msrc.microsoft.com/update-guide/vulnerability/ADV260003" target="_blank" rel="noopener noreferrer nofollow">Microsoft Security Advisory ADV260003 – SMB Security Vulnerability</a><span class="dom">msrc.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Conditional Access</span>
+  <h3>Kit de phishing AiTM « Demon Cookies » : Contournement du MFA Microsoft 365 via de fausses invitations calendrier</h3>
+  <p>Révélé le 22 décembre 2026, le kit de phishing en tant que service (PhaaS) « Demon Cookies » a été identifié dans des campagnes ciblant activement des organisations européennes, avec des serveurs de contrôle hébergés notamment en France. Le vecteur d&#39;attaque combine un leurre Adobe Sign en PDF avec une invitation de calendrier (.ics) dont le rappel planifié relance la victime quelques jours plus tard. La page piège génère d&#39;abord un faux code de validation dans le navigateur de la victime avant de la relayer vers un proxy AiTM Microsoft 365, interceptant à la volée le mot de passe et le jeton de session validé par MFA.</p>
+  <div class="note"><strong>Se protéger et détecter :</strong> Neutralisez totalement ce type d&#39;interception de session en appliquant une politique d&#39;accès conditionnel (Conditional Access) imposant des méthodes d&#39;authentification résistantes au phishing (Passkeys FIDO2 ou Windows Hello for Business via les Authentication Strengths). Exigez également un appareil conforme géré par Intune et surveillez les rejeux anormaux de jetons dans Defender XDR via AADUserRiskEvents | where RiskEventType in (&#39;anomalousToken&#39;, &#39;unfamiliarFeatures&#39;).</div>
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-admin-phish-resistant-mfa" target="_blank" rel="noopener noreferrer nofollow">Conditional Access: Require phishing-resistant MFA - Microsoft Learn</a><span class="dom">learn.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Defender for Office 365</span>
+  <h3>Campagne AiTM « Hostile Harbor » : Enregistrement éclair d&#39;un faux MFA TOTP (« NO_DEVICE ») en 18 secondes</h3>
+  <p>De nouvelles analyses publiées le 21 décembre 2026 détaillent le mode opératoire du kit AiTM « Hostile Harbor », à l&#39;origine du piratage de plus de 2 800 comptes Microsoft 365 dans 265 organisations. Après avoir dérobé les identifiants et le jeton de session en relayant les invites MFA classiques, le kit automatise l&#39;enregistrement d&#39;une nouvelle méthode TOTP nommée « NO_DEVICE » en seulement 18 secondes (médiane de 3,5 minutes). Cette persistance immédiate rend les simples réinitialisations de mot de passe inefficaces et permet aux assaillants de maintenir l&#39;accès pour manipuler les règles de boîtes aux lettres et fouiller SharePoint.</p>
+  <div class="note"><strong>Se protéger et détecter :</strong> Configurez la stratégie d&#39;enregistrement des informations de sécurité dans Entra ID afin d&#39;interdire l&#39;ajout d&#39;une méthode MFA depuis des réseaux non approuvés ou des appareils non conformes. En cas de suspicion d&#39;intrusion, révoquez immédiatement toutes les sessions actives (Revoke-MgUserSignInSession) et supprimez la méthode pirate via KQL : AuditLogs | where OperationName == &#39;Update user&#39; and TargetResources has &#39;NO_DEVICE&#39;.</div>
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/defender-office-365/responding-to-a-compromised-email-account" target="_blank" rel="noopener noreferrer nofollow">Responding to a compromised email account - Microsoft Defender for Office 365</a><span class="dom">learn.microsoft.com</span></li>
+  </ul>
+</article>
+</main>
+<footer class="wrap foot">Récaps générés par IA à partir des sources citées. Mise à jour chaque dimanche.</footer>
+
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Nouveautés Microsoft – 2026-W52 · Veille cyber &amp; Microsoft 365</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Veille cyber &amp; Microsoft 365</a>
+    <nav>
+      <a href="../index.html" >Accueil</a>
+      <a href="../microsoft/index.html" class="on">Nouveautés Microsoft</a><a href="../menaces/index.html" >Attaques et menaces</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumb"><a href="index.html">Nouveautés Microsoft</a> / Semaine 52</p>
+<h1>Nouveautés Microsoft <span class="muted">· semaine 52</span></h1>
+
+<article class="item">
+  <span class="tag">Exchange Online</span>
+  <h3>Exchange Online : Déploiement de la nouvelle console de suivi des messages (Message Trace)</h3>
+  <p>Microsoft déploie en préversion publique la nouvelle interface de suivi des messages (Message Trace) dans le Centre d&#39;administration Exchange (EAC), activée par défaut. Elle étend la recherche quasi temps réel jusqu&#39;à 90 jours (par fenêtres de 10 jours), affine les statuts de remise (quarantaine, filtré comme spam) et intègre des filtres avancés sur l&#39;objet. Une nouvelle commande PowerShell, Get-MessageTraceV2, est également introduite avec le module Exchange Online PowerShell V3 (v3.7.0+). Le consultant doit tester cette nouvelle interface lors de ses diagnostics de flux et mettre à niveau ses scripts d&#39;investigation de messagerie.</p>
+  
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://techcommunity.microsoft.com/blog/exchange/announcing-public-preview-of-the-new-message-trace-in-exchange-online/4356561" target="_blank" rel="noopener noreferrer nofollow">Announcing Public Preview of the New Message Trace in Exchange Online</a><span class="dom">techcommunity.microsoft.com</span></li><li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/exchange/monitoring/trace-an-email-message/message-trace-modern-eac" target="_blank" rel="noopener noreferrer nofollow">Message trace in the new Exchange admin center in Exchange Online</a><span class="dom">learn.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Entra ID</span>
+  <h3>Microsoft Entra ID : Disponibilité générale des passes d&#39;accès temporaires (TAP) pour les invités internes</h3>
+  <p>Microsoft Entra ID permet désormais d&#39;émettre des passes d&#39;accès temporaires (Temporary Access Pass - TAP) pour les utilisateurs invités internes dont les identifiants sont hébergés et gérés dans le locataire de ressource. L&#39;émission est accessible via le centre d&#39;administration Entra ID ou par Microsoft Graph. Cela permet un enrôlement sans mot de passe et l&#39;enregistrement de facteurs d&#39;authentification résistants au phishing (passkeys, FIDO2) pour ces comptes spécifiques. Le consultant doit auditer les stratégies d&#39;authentification par méthode et adapter les processus d&#39;onboarding sécurisé des partenaires ou prestataires internes.</p>
+  
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/entra/fundamentals/whats-new-archive" target="_blank" rel="noopener noreferrer nofollow">Archive for Microsoft Entra releases and announcements</a><span class="dom">learn.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Entra ID</span>
+  <h3>Microsoft Entra ID Governance : Révocation directe des packages d&#39;accès par les approbateurs dans MyAccess</h3>
+  <p>Dans la gestion des droits d&#39;accès (Entitlement Management), les approbateurs peuvent désormais révoquer leur propre décision d&#39;attribution directement depuis le portail MyAccess. Cette capacité supprime la nécessité de solliciter un administrateur global ou d&#39;attendre la prochaine campagne de révision d&#39;accès lorsqu&#39;une approbation a été accordée par erreur ou n&#39;est plus justifiée. Le paramètre doit être activé par les administrateurs dans la page de configuration d&#39;Identity Governance. Le consultant doit tester cette délégation dans les catalogues sensibles et sensibiliser les valideurs métier à ce nouveau levier de gouvernance.</p>
+  
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/entra/fundamentals/whats-new-archive" target="_blank" rel="noopener noreferrer nofollow">Archive for Microsoft Entra releases and announcements</a><span class="dom">learn.microsoft.com</span></li><li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-request-approve" target="_blank" rel="noopener noreferrer nofollow">Approve or deny access requests in Microsoft Entra entitlement management</a><span class="dom">learn.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Defender for Endpoint</span>
+  <h3>Microsoft Defender for Endpoint : Disponibilité générale de l&#39;onboarding simplifié (« Low-Touch ») sur Android</h3>
+  <p>Microsoft généralise le processus d&#39;enrôlement à faible interaction (« Low-Touch Onboarding ») pour Defender for Endpoint sur les appareils mobiles Android gérés via Microsoft Intune. En s&#39;appuyant sur les profils VPN Always-On et les stratégies de configuration d&#39;applications, cette fonctionnalité déclenche la connexion silencieuse (silent sign-on) et pré-accorde les permissions requises, réduisant drastiquement les étapes manuelles imposées à l&#39;utilisateur. Le consultant doit revoir les profils de configuration d&#39;applications Android dans Intune afin de fluidifier les déploiements de sécurité mobile tout en maintenant la conformité des terminaux.</p>
+  
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/defender-endpoint/android-configure" target="_blank" rel="noopener noreferrer nofollow">Configure Microsoft Defender for Endpoint on Android features</a><span class="dom">learn.microsoft.com</span></li>
+  </ul>
+</article><article class="item">
+  <span class="tag">Entra ID</span>
+  <h3>Microsoft Entra ID : Enrichissement des journaux d&#39;audit pour les modifications de stratégie SSPR</h3>
+  <p>Microsoft fait évoluer les journaux d&#39;audit d&#39;Entra ID relatifs aux modifications de la stratégie de réinitialisation de mot de passe en libre-service (SSPR). Toute altération de la configuration (activation, désactivation, méthodes d&#39;authentification autorisées, notifications, personnalisations) consigne désormais précisément les anciennes et nouvelles valeurs dans l&#39;onglet « Modified Properties » de l&#39;événement. Pour le consultant, cette traçabilité accrue facilite la détection de dérives de configuration ou d&#39;actions malveillantes sur ce composant d&#39;authentification critique ; il convient de valider la remontée de ces événements vers Microsoft Sentinel ou le SIEM.</p>
+  
+  <ul class="sources">
+    <li><span class="stype">officielle</span><a href="https://learn.microsoft.com/en-us/entra/fundamentals/whats-new-archive" target="_blank" rel="noopener noreferrer nofollow">Archive for Microsoft Entra releases and announcements</a><span class="dom">learn.microsoft.com</span></li><li><span class="stype">officielle</span><a href="https://support.microsoft.com/en-us/accounts-billing/work-school/reset-your-microsoft-work-or-school-account-password-using-security-info" target="_blank" rel="noopener noreferrer nofollow">Plan a Microsoft Entra self-service password reset deployment</a><span class="dom">support.microsoft.com</span></li>
+  </ul>
+</article>
+</main>
+<footer class="wrap foot">Récaps générés par IA à partir des sources citées. Mise à jour chaque dimanche.</footer>
+
+</body>
+</html>

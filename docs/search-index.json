@@ -1,5 +1,45 @@
 [
   {
+    "t": "Exchange Online : Déploiement de la nouvelle console de suivi des messages (Message Trace)",
+    "s": "Microsoft déploie en préversion publique la nouvelle interface de suivi des messages (Message Trace) dans le Centre d'administration Exchange (EAC), activée par défaut. Elle étend la recherche quasi temps réel jusqu'à 90 jours (par fenêtres de 10 jours), affine les statuts de remise (quarantaine, fi",
+    "g": "Exchange Online",
+    "w": "2026-W52",
+    "u": "microsoft/2026-W52.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft Entra ID : Disponibilité générale des passes d'accès temporaires (TAP) pour les invités internes",
+    "s": "Microsoft Entra ID permet désormais d'émettre des passes d'accès temporaires (Temporary Access Pass - TAP) pour les utilisateurs invités internes dont les identifiants sont hébergés et gérés dans le locataire de ressource. L'émission est accessible via le centre d'administration Entra ID ou par Micr",
+    "g": "Entra ID",
+    "w": "2026-W52",
+    "u": "microsoft/2026-W52.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft Entra ID Governance : Révocation directe des packages d'accès par les approbateurs dans MyAccess",
+    "s": "Dans la gestion des droits d'accès (Entitlement Management), les approbateurs peuvent désormais révoquer leur propre décision d'attribution directement depuis le portail MyAccess. Cette capacité supprime la nécessité de solliciter un administrateur global ou d'attendre la prochaine campagne de révis",
+    "g": "Entra ID",
+    "w": "2026-W52",
+    "u": "microsoft/2026-W52.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft Defender for Endpoint : Disponibilité générale de l'onboarding simplifié (« Low-Touch ») sur Android",
+    "s": "Microsoft généralise le processus d'enrôlement à faible interaction (« Low-Touch Onboarding ») pour Defender for Endpoint sur les appareils mobiles Android gérés via Microsoft Intune. En s'appuyant sur les profils VPN Always-On et les stratégies de configuration d'applications, cette fonctionnalité ",
+    "g": "Defender for Endpoint",
+    "w": "2026-W52",
+    "u": "microsoft/2026-W52.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Microsoft Entra ID : Enrichissement des journaux d'audit pour les modifications de stratégie SSPR",
+    "s": "Microsoft fait évoluer les journaux d'audit d'Entra ID relatifs aux modifications de la stratégie de réinitialisation de mot de passe en libre-service (SSPR). Toute altération de la configuration (activation, désactivation, méthodes d'authentification autorisées, notifications, personnalisations) co",
+    "g": "Entra ID",
+    "w": "2026-W52",
+    "u": "microsoft/2026-W52.html",
+    "sec": "Nouveautés Microsoft"
+  },
+  {
     "t": "Microsoft Entra ID : Disponibilité générale du hub « Nouveautés dans Microsoft Entra »",
     "s": "Microsoft a officialisé la disponibilité générale du panneau centralisé « Nouveautés dans Microsoft Entra » directement accessible au sommet de la barre de navigation du centre d'administration. Ce tableau de bord regroupe les annonces de modifications, les dépréciations programmées, les stratégies ",
     "g": "Entra ID",
@@ -374,6 +414,30 @@
     "w": "2026-W40",
     "u": "microsoft/2026-W40.html",
     "sec": "Nouveautés Microsoft"
+  },
+  {
+    "t": "Avis Microsoft ADV260003 : Faille de contournement de signature SMB 3.1.1 (CVE-2026-126983) sans correctif",
+    "s": "Le 23 décembre 2026, Microsoft a publié l'avis de sécurité ADV260003 concernant une vulnérabilité de réutilisation de nonce dans l'algorithme de signature SMB 3.1.1 AES-128-GMAC (CVE-2026-126983, score CVSS 7.4). Un attaquant en position d'homme du milieu (AiTM) sur le réseau local peut falsifier de",
+    "g": "Defender for Endpoint",
+    "w": "2026-W52",
+    "u": "menaces/2026-W52.html",
+    "sec": "Attaques et menaces"
+  },
+  {
+    "t": "Kit de phishing AiTM « Demon Cookies » : Contournement du MFA Microsoft 365 via de fausses invitations calendrier",
+    "s": "Révélé le 22 décembre 2026, le kit de phishing en tant que service (PhaaS) « Demon Cookies » a été identifié dans des campagnes ciblant activement des organisations européennes, avec des serveurs de contrôle hébergés notamment en France. Le vecteur d'attaque combine un leurre Adobe Sign en PDF avec ",
+    "g": "Conditional Access",
+    "w": "2026-W52",
+    "u": "menaces/2026-W52.html",
+    "sec": "Attaques et menaces"
+  },
+  {
+    "t": "Campagne AiTM « Hostile Harbor » : Enregistrement éclair d'un faux MFA TOTP (« NO_DEVICE ») en 18 secondes",
+    "s": "De nouvelles analyses publiées le 21 décembre 2026 détaillent le mode opératoire du kit AiTM « Hostile Harbor », à l'origine du piratage de plus de 2 800 comptes Microsoft 365 dans 265 organisations. Après avoir dérobé les identifiants et le jeton de session en relayant les invites MFA classiques, l",
+    "g": "Defender for Office 365",
+    "w": "2026-W52",
+    "u": "menaces/2026-W52.html",
+    "sec": "Attaques et menaces"
   },
   {
     "t": "Vulnérabilité critique CVE-2026-145705 (« IIS2Bleed ») : fuite de mémoire HTTP.sys ajoutée au catalogue CISA KEV",
